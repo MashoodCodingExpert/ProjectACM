@@ -476,18 +476,20 @@ def replace_food_meal(
 
 @router.get("/ai-meals/status")
 def ai_meals_status(user: CurrentUser) -> dict[str, Any]:
-    return {"available": bool(get_settings().anthropic_api_key)}
+    which = ai_meals.provider()
+    return {"available": which is not None, "provider": which}
 
 
 @router.post("/ai-meals", status_code=201)
 def suggest_ai_meals(user: CurrentUser, db: DbSession) -> dict[str, Any]:
-    """Ask Claude for new recipe ideas from catalog ingredients; the app checks and prices them."""
+    """Ask the AI for new recipe ideas from catalog ingredients; the app checks and prices them."""
     settings = get_settings()
-    if not settings.anthropic_api_key:
+    if ai_meals.provider() is None:
         raise ApiError(
             503,
             "ai_not_configured",
-            "AI meal ideas are off. Add ANTHROPIC_API_KEY to backend/.env and restart the app.",
+            "AI meal ideas are off. Add GEMINI_API_KEY (or ANTHROPIC_API_KEY) to backend/.env "
+            "and restart the app.",
             retryable=False,
         )
     profile = db.get(Profile, user.id)

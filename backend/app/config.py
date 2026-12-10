@@ -19,7 +19,10 @@ class Settings(BaseSettings):
 
     # Optional integrations; all disabled unless configured (spec section 10).
     llm_api_key: str | None = None
-    # AI meal ideas (Claude suggests recipes; the app checks and prices them). Off unless set.
+    # AI meal ideas (an AI suggests recipes; the app checks and prices them). Off unless a key
+    # is set. GEMINI_API_KEY wins when both are set.
+    gemini_api_key: str | None = None
+    gemini_model: str = "gemini-3.8-flash"
     anthropic_api_key: str | None = None
     ai_meals_model: str = "claude-opus-5-5"
     usda_api_key: str | None = None

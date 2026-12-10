@@ -1,12 +1,12 @@
-"""AI meal ideas: Claude suggests recipes, the app checks them and prices them.
+"""AI meal ideas: an AI (Gemini or Claude) suggests recipes; the app checks and prices them.
 
-Claude only proposes recipe ideas built from ingredients that are already in the price
+The AI only proposes recipe ideas built from ingredients that are already in the price
 catalog. It never sets prices, totals, nutrition or certification (spec section 1). The
 app checks every idea against the student's food rules, works out cost from catalog
 prices and nutrition from reference data, and saves accepted ideas as unreviewed draft
 recipes that the meal planner can use like any other draft.
 
-What is sent to Claude: ingredient names, kitchen equipment, a cooking time limit and
+What is sent to the AI: ingredient names, kitchen equipment, a cooking time limit and
 meal types. No budget, allergies, diet labels, profile or account data is sent; the
 ingredient list is already filtered by the student's allergies and diet.
 """
@@ -101,6 +101,68 @@ class AiFailed(Exception):
     pass
 
 
+SYSTEM_PROMPT = (
+    "You write short, practical recipes. Ingredient keys must come exactly from "
+    "the list the user gives."
+)
+
+
+def provider() -> str | None:
+    """The AI provider to use: Gemini if GEMINI_API_KEY is set, else Claude, else none."""
+    settings = get_settings()
+    if settings.gemini_api_key:
+        return "gemini"
+    if settings.anthropic_api_key:
+        return "claude"
+    return None
+
+
+def ask_ai(prompt: str) -> AiRecipeList:
+    which = provider()
+    if which == "gemini":
+        return ask_gemini(prompt)
+    if which == "claude":
+        return ask_claude(prompt)
+    raise AiNotConfigured
+
+
+def ask_gemini(prompt: str) -> AiRecipeList:
+    """Call the Gemini API with structured JSON output."""
+    from google import genai
+    from google.genai import errors, types
+
+    settings = get_settings()
+    client = genai.Client(api_key=settings.gemini_api_key)
+    try:
+        response = client.models.generate_content(
+            model=settings.gemini_model,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                system_instruction=SYSTEM_PROMPT,
+                response_mime_type="application/json",
+                response_schema=AiRecipeList,
+                max_output_tokens=32768,
+            ),
+        )
+    except errors.ClientError as e:
+        if e.code in (401, 403) or "API key" in str(e):
+            raise AiFailed("The Gemini API key was not accepted. Check GEMINI_API_KEY.") from e
+        if e.code == 429:
+            raise AiFailed("The AI service is busy or out of free quota. Try again later.") from e
+        raise AiFailed(f"The AI service returned an error ({e.code}).") from e
+    except errors.APIError as e:
+        raise AiFailed(f"The AI service returned an error ({e.code}).") from e
+    except OSError as e:
+        raise AiFailed("Couldn't reach the AI service. Check the internet connection.") from e
+    parsed = response.parsed
+    if isinstance(parsed, AiRecipeList):
+        return parsed
+    try:
+        return AiRecipeList.model_validate_json(response.text or "")
+    except ValueError as e:
+        raise AiFailed("The AI didn't return usable meal ideas. Try again.") from e
+
+
 def ask_claude(prompt: str) -> AiRecipeList:
     """Call the Anthropic API with structured output. Only used when a key is set."""
     import anthropic
@@ -117,10 +179,7 @@ def ask_claude(prompt: str) -> AiRecipeList:
             fallbacks="default",
             thinking={"type": "adaptive"},
             output_config={"effort": "medium"},
-            system=(
-                "You write short, practical recipes. Ingredient keys must come exactly from "
-                "the list the user gives."
-            ),
+            system=SYSTEM_PROMPT,
             messages=[{"role": "user", "content": prompt}],
             output_format=AiRecipeList,
         )
@@ -208,7 +267,7 @@ def suggest_meals(
         count=count,
         avoid_names=sorted({r.name for r in catalog.recipes})[:60],
     )
-    ideas = (ask or ask_claude)(prompt.text())
+    ideas = (ask or ask_ai)(prompt.text())
 
     result = MealIdeaResult()
     existing_names = {r.name.lower() for r in catalog.recipes}

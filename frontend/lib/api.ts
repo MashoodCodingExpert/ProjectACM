@@ -127,7 +127,10 @@ export const api = {
     }),
   foodPlan: (id: string) => request<FoodPlanOut>(`/food-plans/${id}`),
   latestFoodPlan: () => request<FoodPlanOut>("/food-plans/latest"),
-  aiMealsStatus: () => request<{ available: boolean }>("/ai-meals/status"),
+  aiMealsStatus: () =>
+    request<{ available: boolean; provider: "gemini" | "claude" | null }>(
+      "/ai-meals/status",
+    ),
   suggestAiMeals: () => request<AiMealsOut>("/ai-meals", { method: "POST" }),
   rankHousing: (body: {
     weights?: Record<string, number> | null;

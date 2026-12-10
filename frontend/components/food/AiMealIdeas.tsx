@@ -5,7 +5,7 @@ import { ApiError, api } from "@/lib/api";
 import { formatUsd } from "@/lib/money";
 import type { AiMealsOut } from "@/lib/types";
 
-/** Ask Claude for new meal ideas. The app checks each idea and prices it from the catalog. */
+/** Ask an AI (Gemini or Claude) for new meal ideas. The app checks each idea and prices it from the catalog. */
 export function AiMealIdeas({
   onRebuild,
   disabled,
@@ -14,6 +14,7 @@ export function AiMealIdeas({
   disabled: boolean;
 }) {
   const [available, setAvailable] = useState<boolean | null>(null);
+  const [provider, setProvider] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState<AiMealsOut | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -22,7 +23,11 @@ export function AiMealIdeas({
     let live = true;
     api
       .aiMealsStatus()
-      .then((s) => live && setAvailable(s.available))
+      .then((s) => {
+        if (!live) return;
+        setAvailable(s.available);
+        setProvider(s.provider);
+      })
       .catch(() => live && setAvailable(false));
     return () => {
       live = false;
@@ -51,8 +56,13 @@ export function AiMealIdeas({
         New meal ideas
       </h2>
       <p className="prose-width">
-        Claude suggests new recipes using only groceries we have prices for. We
-        check each idea against your food rules, and we work out its cost and
+        {provider === "claude"
+          ? "Claude"
+          : provider === "gemini"
+            ? "Gemini"
+            : "An AI"}{" "}
+        suggests new recipes using only groceries we have prices for. We check
+        each idea against your food rules, and we work out its cost and
         nutrition from store prices. The AI never sets prices.
       </p>
       {available === false ? (

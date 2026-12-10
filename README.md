@@ -41,13 +41,16 @@ scripts/dev.sh
 Open http://localhost:3000 and choose **Build my plan**. Press Ctrl+C in Git Bash to stop.
 A step-by-step walkthrough is in [docs/DEMO.md](docs/DEMO.md).
 
-## Optional: AI meal ideas (Anthropic API key)
+## Optional: AI meal ideas (Gemini or Anthropic API key)
 
-The "Suggest meals with AI" button on the Meals page uses Claude. Everything else works without it.
+The "Suggest meals with AI" button on the Meals page uses Gemini or Claude. Everything else works
+without it.
 
-1. Get a key at https://console.anthropic.com/ .
+1. Get a Gemini key at https://aistudio.google.com/apikey (or an Anthropic key at
+   https://console.anthropic.com/).
 2. Open `backend/.env` (created by the setup step) in a text editor and paste your key after the
-   equals sign: `ANTHROPIC_API_KEY=your-key-here`
+   equals sign: `GEMINI_API_KEY=your-key-here` (or `ANTHROPIC_API_KEY=your-key-here`).
+   If both are set, Gemini is used.
 3. Stop and restart `scripts/dev.sh`.
 
 `backend/.env` is ignored by Git, so your key stays on your computer. **Never put your key in
@@ -58,3 +61,4 @@ The "Suggest meals with AI" button on the Meals page uses Claude. Everything els
 - The sample listings expire in early January 2027. For a later demo, add newer posts to
   `data/sample/utd_sample_housing.json` and run `uv run python -m app.cli seed --demo` in `backend/`.
 - Stack: Next.js (frontend), FastAPI and SciPy (backend), PostgreSQL.
+- If you already ran setup before Gemini support was added, run `uv sync` in `backend/` once.

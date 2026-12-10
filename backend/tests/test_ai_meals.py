@@ -75,7 +75,9 @@ def test_ai_meal_ideas_are_checked_priced_and_used_by_the_planner(
 
     monkeypatch.setattr(ai_meals, "ask_claude", fake)
     monkeypatch.setattr(get_settings(), "anthropic_api_key", "test-key")
-    assert client.get("/api/v1/ai-meals/status", headers=auth).json() == {"available": True}
+    monkeypatch.setattr(get_settings(), "gemini_api_key", None)
+    status = client.get("/api/v1/ai-meals/status", headers=auth).json()
+    assert status == {"available": True, "provider": "claude"}
 
     r = client.post("/api/v1/ai-meals", headers=auth)
     assert r.status_code == 201, r.text
@@ -137,7 +139,9 @@ def test_ai_meals_off_without_a_key(
 ) -> None:
     _profile(client, auth, food)
     monkeypatch.setattr(get_settings(), "anthropic_api_key", None)
-    assert client.get("/api/v1/ai-meals/status", headers=auth).json() == {"available": False}
+    monkeypatch.setattr(get_settings(), "gemini_api_key", None)
+    status = client.get("/api/v1/ai-meals/status", headers=auth).json()
+    assert status == {"available": False, "provider": None}
     r = client.post("/api/v1/ai-meals", headers=auth)
     assert r.status_code == 503 and r.json()["code"] == "ai_not_configured"
 
@@ -154,3 +158,31 @@ def test_ai_failure_is_reported_and_saves_nothing(
     monkeypatch.setattr(get_settings(), "anthropic_api_key", "test-key")
     r = client.post("/api/v1/ai-meals", headers=auth)
     assert r.status_code == 502 and "busy" in r.json()["message"]
+
+
+def test_gemini_key_is_used_when_set(
+    client: TestClient, auth: dict[str, str], food: str, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    _profile(client, auth, food)
+    calls: list[str] = []
+
+    def fake_gemini(prompt: str) -> ai_meals.AiRecipeList:
+        calls.append("gemini")
+        return ai_meals.AiRecipeList(
+            recipes=[_idea("Gemini bean cup", "main", {"black_beans_canned": 150, "salsa": 40})]
+        )
+
+    def fake_claude(prompt: str) -> ai_meals.AiRecipeList:
+        calls.append("claude")
+        return ai_meals.AiRecipeList(recipes=[])
+
+    monkeypatch.setattr(ai_meals, "ask_gemini", fake_gemini)
+    monkeypatch.setattr(ai_meals, "ask_claude", fake_claude)
+    monkeypatch.setattr(get_settings(), "gemini_api_key", "g-key")
+    monkeypatch.setattr(get_settings(), "anthropic_api_key", "a-key")
+    status = client.get("/api/v1/ai-meals/status", headers=auth).json()
+    assert status == {"available": True, "provider": "gemini"}
+    r = client.post("/api/v1/ai-meals", headers=auth)
+    assert r.status_code == 201, r.text
+    assert calls == ["gemini"]
+    assert [a["name"] for a in r.json()["added"]] == ["Gemini bean cup"]
