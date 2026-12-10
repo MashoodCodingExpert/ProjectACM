@@ -27,7 +27,9 @@ export function Dashboard() {
   const [profile, setProfile] = useState<ProfileOut | null>(null);
   const [data, setData] = useState<BudgetResponse | null>(null);
   const [budgetCents, setBudgetCents] = useState<number | null>(null);
-  const [state, setState] = useState<"loading" | "empty" | "ready" | "error">("loading");
+  const [state, setState] = useState<"loading" | "empty" | "ready" | "error">(
+    "loading",
+  );
   const [message, setMessage] = useState("");
   const [announce, setAnnounce] = useState("");
   const [saving, setSaving] = useState(false);
@@ -42,7 +44,11 @@ export function Dashboard() {
         setState("ready");
       })
       .catch((err: unknown) => {
-        if (err instanceof ApiError && (err.status === 404 || err.status === 422)) setState("empty");
+        if (
+          err instanceof ApiError &&
+          (err.status === 404 || err.status === 422)
+        )
+          setState("empty");
         else setState("error");
       });
   }, []);
@@ -60,7 +66,13 @@ export function Dashboard() {
       void _v;
       void _c;
       api
-        .preview({ ...rest, budget: { ...rest.budget, monthly_budget_cents: budgetCents } }, ctrl.signal)
+        .preview(
+          {
+            ...rest,
+            budget: { ...rest.budget, monthly_budget_cents: budgetCents },
+          },
+          ctrl.signal,
+        )
         .then((r) => {
           setData(r);
           setAnnounce(budgetSummarySentence(r.result));
@@ -79,14 +91,21 @@ export function Dashboard() {
     try {
       const { version, ...rest } = profile;
       const out = await api.putProfile(
-        sendableDraft({ ...rest, budget: { ...rest.budget, monthly_budget_cents: budgetCents } }),
+        sendableDraft({
+          ...rest,
+          budget: { ...rest.budget, monthly_budget_cents: budgetCents },
+        }),
         version,
       );
       setProfile(out);
       clearLocalDraft();
       setMessage("Saved. Your plan uses the new budget.");
     } catch (err) {
-      setMessage(err instanceof ApiError ? err.body.message : "We couldn't save. Try again.");
+      setMessage(
+        err instanceof ApiError
+          ? err.body.message
+          : "We couldn't save. Try again.",
+      );
     } finally {
       setSaving(false);
     }
@@ -117,7 +136,8 @@ export function Dashboard() {
       <div className="flex flex-col gap-4">
         <h1 className="text-2xl font-bold">Your monthly plan</h1>
         <p role="alert" className="field-error">
-          Your plan is unavailable right now. Check your connection and reload the page.
+          Your plan is unavailable right now. Check your connection and reload
+          the page.
         </p>
       </div>
     );
@@ -131,18 +151,35 @@ export function Dashboard() {
     <div className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
         <h1 className="text-2xl font-bold">Your monthly plan</h1>
-        {fixtures.length ? <DemoBadge updatedAt={fixtures[0].observed_at} /> : null}
+        {fixtures.length ? (
+          <DemoBadge updatedAt={fixtures[0].observed_at} />
+        ) : null}
         {data.chosen_plan ? (
           <p>
             Using your {data.chosen_plan.mode} plan ({data.chosen_plan.home}).{" "}
             <Link href={`/plans/${data.chosen_plan.id}`}>View that plan</Link>
           </p>
-        ) : null}
+        ) : (
+          <div className="panel flex flex-col gap-2 p-4" data-testid="no-plan">
+            <p className="font-bold">You haven&apos;t picked a plan yet.</p>
+            <p className="prose-width">
+              The amounts below come straight from your answers. Build your
+              plans to get a home, a 5-day meal plan and a grocery list, and
+              we&apos;ll use the balanced one here.
+            </p>
+            <Link href="/plans?auto=1" className="btn btn-primary self-start">
+              Build my plans
+            </Link>
+          </div>
+        )}
       </div>
 
       <div className="grid grid-cols-1 gap-6 min-[900px]:grid-cols-[minmax(0,1fr)_360px] min-[900px]:items-start">
         <div className="flex min-w-0 flex-col gap-6">
-          <section aria-labelledby="status-h" className="panel flex flex-col gap-2 p-4">
+          <section
+            aria-labelledby="status-h"
+            className="panel flex flex-col gap-2 p-4"
+          >
             <h2 id="status-h" className="text-xl font-bold">
               {r.status === "fits"
                 ? "Your plan fits your budget"
@@ -151,9 +188,12 @@ export function Dashboard() {
                   : "Your plan is over budget"}
             </h2>
             <p className="money text-lg">
-              {r.status === "fits" && `${formatUsd(r.after_savings_cents)} left each month after savings.`}
-              {r.status === "savings_missed" && `Savings target missed by ${formatUsd(r.savings_gap_cents)}.`}
-              {r.status === "over_budget" && `Over budget by ${formatUsd(r.over_budget_cents)}.`}
+              {r.status === "fits" &&
+                `${formatUsd(r.after_savings_cents)} left each month after savings.`}
+              {r.status === "savings_missed" &&
+                `Savings target missed by ${formatUsd(r.savings_gap_cents)}.`}
+              {r.status === "over_budget" &&
+                `Over budget by ${formatUsd(r.over_budget_cents)}.`}
             </p>
             {r.provisional ? (
               <div className="rounded-[var(--radius-control)] border-2 border-dashed border-line p-3">
@@ -177,7 +217,10 @@ export function Dashboard() {
             ) : null}
           </section>
 
-          <section aria-labelledby="try-h" className="panel flex flex-col gap-3 p-4">
+          <section
+            aria-labelledby="try-h"
+            className="panel flex flex-col gap-3 p-4"
+          >
             <h2 id="try-h" className="text-xl font-bold">
               Try a different budget
             </h2>
@@ -195,14 +238,21 @@ export function Dashboard() {
               required
             />
             <div className="flex flex-wrap items-center gap-3">
-              <button type="button" className="btn btn-primary" disabled={!changed || saving} onClick={() => void save()}>
+              <button
+                type="button"
+                className="btn btn-primary"
+                disabled={!changed || saving}
+                onClick={() => void save()}
+              >
                 Save changes
               </button>
               {changed ? (
                 <button
                   type="button"
                   className="btn btn-secondary"
-                  onClick={() => setBudgetCents(profile.budget.monthly_budget_cents)}
+                  onClick={() =>
+                    setBudgetCents(profile.budget.monthly_budget_cents)
+                  }
                 >
                   Undo
                 </button>
@@ -219,7 +269,9 @@ export function Dashboard() {
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-left">
-                <caption className="sr-only">Monthly costs by category, with how each was counted</caption>
+                <caption className="sr-only">
+                  Monthly costs by category, with how each was counted
+                </caption>
                 <thead>
                   <tr className="border-b-2 border-line">
                     <th scope="col" className="py-2 pr-2">
@@ -234,19 +286,39 @@ export function Dashboard() {
                   </tr>
                 </thead>
                 <tbody>
-                  {r.lines.map((l) => (
-                    <tr key={l.category} className="border-b border-mist align-top">
+                  {r.lines
+                    .filter((l) => l.counted_cents !== 0 || l.status !== "not_applicable")
+                    .map((l) => (
+                    <tr
+                      key={l.category}
+                      className="border-b border-mist align-top"
+                    >
                       <th scope="row" className="py-2 pr-2 font-normal">
                         {l.label}
-                        {l.locked ? <span className="text-sm text-ink-muted"> (locked)</span> : null}
-                        {l.conversion_note ? (
-                          <span className="block text-sm text-ink-muted">{l.conversion_note}</span>
+                        {l.locked ? (
+                          <span className="text-sm text-ink-muted">
+                            {" "}
+                            (locked)
+                          </span>
                         ) : null}
-                        {l.note ? <span className="block text-sm text-ink-muted">{l.note}</span> : null}
+                        {l.conversion_note ? (
+                          <span className="block text-sm text-ink-muted">
+                            {l.conversion_note}
+                          </span>
+                        ) : null}
+                        {l.note ? (
+                          <span className="block text-sm text-ink-muted">
+                            {l.note}
+                          </span>
+                        ) : null}
                       </th>
-                      <td className="py-2 pr-2 text-sm">{BASIS_TEXT[l.basis] ?? l.basis}</td>
+                      <td className="py-2 pr-2 text-sm">
+                        {BASIS_TEXT[l.basis] ?? l.basis}
+                      </td>
                       <td className="money py-2 text-right">
-                        {l.counted_cents === null ? "Unknown" : formatUsd(l.counted_cents)}
+                        {l.counted_cents === null
+                          ? "Unknown"
+                          : formatUsd(l.counted_cents)}
                       </td>
                     </tr>
                   ))}
@@ -256,7 +328,9 @@ export function Dashboard() {
                     <th scope="row" colSpan={2} className="py-2 text-left">
                       Total spending
                     </th>
-                    <td className="money py-2 text-right">{formatUsd(r.expense_total_cents)}</td>
+                    <td className="money py-2 text-right">
+                      {formatUsd(r.expense_total_cents)}
+                    </td>
                   </tr>
                 </tfoot>
               </table>
@@ -264,11 +338,16 @@ export function Dashboard() {
           </section>
 
           {r.upfront.items.length || r.upfront.upfront_cash_cents !== null ? (
-            <section aria-labelledby="up-h" className="panel flex flex-col gap-2 p-4">
+            <section
+              aria-labelledby="up-h"
+              className="panel flex flex-col gap-2 p-4"
+            >
               <h2 id="up-h" className="text-xl font-bold">
                 One-time move-in cash
               </h2>
-              <p className="text-sm text-ink-muted">Separate from your monthly budget.</p>
+              <p className="text-sm text-ink-muted">
+                Separate from your monthly budget.
+              </p>
               <ul className="flex flex-col gap-1">
                 {r.upfront.items.map((i) => (
                   <li key={i.label} className="flex justify-between gap-2">
@@ -301,17 +380,22 @@ export function Dashboard() {
                 {data.sources.map((s) => (
                   <li key={s.id}>
                     {s.label}
-                    {s.observed_at ? `, dated ${formatDate(s.observed_at)}` : ""}
+                    {s.observed_at
+                      ? `, dated ${formatDate(s.observed_at)}`
+                      : ""}
                     {s.is_fixture ? " (synthetic demo data)" : ""}
                   </li>
                 ))}
               </ul>
             ) : null}
             <Explain term="estimate ranges use their upper value">
-              When a cost could fall anywhere in a range, we count the higher end so the plan doesn&apos;t look more
-              affordable than it might be.
+              When a cost could fall anywhere in a range, we count the higher
+              end so the plan doesn&apos;t look more affordable than it might
+              be.
             </Explain>
-            <p className="text-sm text-ink-muted">Calculation version {r.algorithm_version}.</p>
+            <p className="text-sm text-ink-muted">
+              Calculation version {r.algorithm_version}.
+            </p>
           </section>
 
           <div className="flex flex-wrap gap-3">
@@ -330,7 +414,10 @@ export function Dashboard() {
           </div>
         </div>
 
-        <aside aria-labelledby="bar-h" className="panel flex flex-col gap-3 p-4 min-[900px]:sticky min-[900px]:top-4">
+        <aside
+          aria-labelledby="bar-h"
+          className="panel flex flex-col gap-3 p-4 min-[900px]:sticky min-[900px]:top-4"
+        >
           <h2 id="bar-h" className="text-lg font-bold">
             Budget Bar
           </h2>

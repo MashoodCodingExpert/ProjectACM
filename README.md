@@ -56,9 +56,21 @@ without it.
 `backend/.env` is ignored by Git, so your key stays on your computer. **Never put your key in
 `backend/.env.example` or any other file you commit.**
 
+## Getting updates
+
+After you pull a newer version, stop `scripts/dev.sh`, then in Git Bash run:
+
+```bash
+cd backend && uv sync && uv run python -m app.cli seed --demo && cd ..
+scripts/dev.sh
+```
+
 ## Notes
 
+- Free bus times: The Pearl and Estates on Frankford show about 4 minutes on the UTD Comet Cruiser
+  883 West (ride only; the walk to the stop and the wait are not included).
+- The living-costs step asks only about utilities, internet, phone and transport. Other everyday
+  costs count as $0.
 - The sample listings expire in early January 2027. For a later demo, add newer posts to
   `data/sample/utd_sample_housing.json` and run `uv run python -m app.cli seed --demo` in `backend/`.
 - Stack: Next.js (frontend), FastAPI and SciPy (backend), PostgreSQL.
-- If you already ran setup before Gemini support was added, stop `scripts/dev.sh`, then run `uv sync` in `backend/` once.

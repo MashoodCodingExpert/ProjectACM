@@ -161,6 +161,7 @@ export function PropertyView({ id }: { id: string }) {
                 <tr key={c.mode} className="border-b border-mist">
                   <th scope="row" className="py-1 pr-2 font-normal">
                     {MODE_LABEL[c.mode] ?? c.mode}
+                    {c.mode === "transit" ? " (ride only, walk to the stop not included)" : ""}
                   </th>
                   <td className="money py-1 pr-2 text-right">{c.minutes ?? "Unknown"}</td>
                   <td className="money py-1 pr-2 text-right">

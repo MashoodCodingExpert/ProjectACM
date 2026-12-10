@@ -30,13 +30,7 @@ const LIVING: ExpenseFieldConfig[] = [
   { category: "utilities", label: "Utilities", period: "monthly", sliderMax: 30_000, step: 500, chips: [0, 5_000, 7_500] },
   { category: "internet", label: "Internet", period: "monthly", sliderMax: 15_000, step: 500, chips: [0, 3_000, 5_000] },
   { category: "phone", label: "Phone", period: "monthly", sliderMax: 15_000, step: 100, chips: [1_500, 2_500, 4_000] },
-  { category: "transport", label: "Transport", period: "monthly", sliderMax: 30_000, step: 500, chips: [0, 2_500, 5_000], help: "Bus, gas, parking, rideshare. We don't assume any pass is free." },
-  { category: "laundry", label: "Laundry", period: "monthly", sliderMax: 10_000, step: 500, chips: [0, 1_500, 2_500] },
-  { category: "household", label: "Household items", period: "monthly", sliderMax: 15_000, step: 500, chips: [0, 2_000, 4_000] },
-  { category: "healthcare", label: "Healthcare and insurance", period: "monthly", sliderMax: 50_000, step: 500, chips: [0, 5_000, 10_000] },
-  { category: "personal", label: "Personal", period: "monthly", sliderMax: 20_000, step: 500, chips: [0, 2_500, 5_000] },
-  { category: "leisure", label: "Leisure", period: "monthly", sliderMax: 30_000, step: 500, chips: [0, 2_500, 5_000] },
-  { category: "other_obligations", label: "Other obligations", period: "monthly", sliderMax: 100_000, step: 500, chips: [0] },
+  { category: "transport", label: "Transport", period: "monthly", sliderMax: 30_000, step: 500, chips: [0, 2_500, 5_000], help: "Bus, gas, parking, rideshare. The UTD Comet Cruiser bus is free, so enter $0 if that is how you get around." },
 ];
 const TUITION: ExpenseFieldConfig = {
   category: "tuition_debt",

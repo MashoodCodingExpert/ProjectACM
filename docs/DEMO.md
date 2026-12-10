@@ -20,7 +20,7 @@ a fresh demo.
 1. **Landing.** UT Dallas is the only campus, the demo badge shows the data date. Choose **Build my plan**.
 2. **Questionnaire.** Enter a monthly budget (for example $1,500) and a savings target. Under housing,
    choose to look for a place, with a max rent around $800, a move-in date in January 2027, a
-   45-minute commute, and walk and car as travel modes. On the diet step,
+   30-minute commute, and walk and bus as travel modes. On the diet step,
    confirm you are 18+ and accept the general targets. On living costs, try the three states on one
    line: an amount, "I don't know" and "Not applicable ($0)". The Budget Bar on the right updates live.
 3. **Dashboard.** Shows the month split into housing, food, transport and the rest, and whether it fits.
@@ -33,8 +33,8 @@ a fresh demo.
 6. **Meals and housing pages.** `/food` shows the chosen meal plan. `/housing` ranks the real listings
    (Northside, The Pearl on Frankford, ...) with the score broken down (cost, commute, popularity,
    preferences, data quality). Open "listings left out, and why" to show the app being honest: an ad
-   that doesn't say whether rent is per person, rents over your cap, and Estates on Frankford, which
-   has no commute time yet. Living-room spaces appear under "Places to look into", not as ranked homes.
+   that doesn't say whether rent is per person and rents over your cap. The Pearl and Estates on
+   Frankford show a free 4-minute bus ride (ride only, walk to the stop not included). Living-room spaces appear under "Places to look into", not as ranked homes.
 
 ## 3. Run the tests (optional)
 

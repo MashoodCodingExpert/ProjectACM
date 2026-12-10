@@ -23,7 +23,10 @@
       "address": "7575 Frankford Rd, Dallas, TX 75252",
       "aliases": ["eof", "estates on frankford"],
       "address_source": "UMoveFree apartment listing, checked 2026-12-09",
-      "commute": []
+      "commute": [
+        {"mode": "transit", "minutes": 4, "miles": null, "cost_cents": 0, "confidence": 0.3,
+         "source": "UTD Comet Cruiser 883 West timetable (services.utdallas.edu/transit/cruiser, checked 2026-12-10): about 4 min ride from the Frankford Rd @ Osage Plaza Pkwy stop to the University Transit Center. Free, no pass needed. Walk to the stop and wait time not included."}
+      ]
     },
     {
       "key": "pearl",
@@ -33,7 +36,9 @@
       "address_source": "homes.com lists The Pearl on Frankford at 7421 Frankford Rd; a Dec 7 post gives the same address for Grandea Northland, so both names are treated as one property",
       "commute": [
         {"mode": "walk", "minutes": 44, "miles": 2.3, "cost_cents": 0, "confidence": 0.6,
-         "source": "TravelTime walking estimate on the TWU off-campus housing listing"}
+         "source": "TravelTime walking estimate on the TWU off-campus housing listing"},
+        {"mode": "transit", "minutes": 4, "miles": null, "cost_cents": 0, "confidence": 0.3,
+         "source": "UTD Comet Cruiser 883 West timetable (services.utdallas.edu/transit/cruiser, checked 2026-12-10): about 4 min ride from the Frankford Rd @ Osage Plaza Pkwy stop to the University Transit Center. Free, no pass needed. Walk to the stop and wait time not included."}
       ]
     },
     {

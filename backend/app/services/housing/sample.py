@@ -116,7 +116,9 @@ def load_sample_housing(
                 ce = CommuteEstimate(university_id=uni_id, property_id=prop.id, mode=c["mode"])
                 db.add(ce)
             ce.minutes = c["minutes"]
-            ce.distance_meters = round(c["miles"] * METERS_PER_MILE)
+            ce.distance_meters = (
+                round(c["miles"] * METERS_PER_MILE) if c["miles"] is not None else None
+            )
             ce.monthly_cost_cents = c["cost_cents"]
             ce.source_id = src.id
             ce.observed_at = now

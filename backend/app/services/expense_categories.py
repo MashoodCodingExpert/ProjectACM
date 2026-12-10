@@ -70,5 +70,11 @@ CATEGORIES: tuple[ExpenseCategory, ...] = (
     ),
 )
 
+# Categories the app no longer asks about (owner decision, 2026-12-10): they count as $0 and are
+# hidden. The engine keeps them so a later release can ask again without a schema change.
+NOT_ASKED: frozenset[str] = frozenset(
+    {"laundry", "household", "personal", "leisure", "healthcare", "other_obligations"}
+)
+
 CATEGORY_BY_KEY: dict[str, ExpenseCategory] = {c.key: c for c in CATEGORIES}
 BAR_GROUP_ORDER: tuple[BarGroup, ...] = tuple(BarGroup)

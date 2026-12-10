@@ -21,6 +21,7 @@ def profile_body(utd_id: str, **overrides: Any) -> dict[str, Any]:
             {"category": "utilities", "status": "fixed", "amount_cents": 6_000},
             {"category": "transport", "status": "fixed", "amount_cents": 1_500},
             {"category": "phone", "status": "fixed", "amount_cents": 2_000},
+            # The app no longer asks about personal or leisure costs: these two are ignored ($0).
             {"category": "personal", "status": "fixed", "amount_cents": 3_000},
             {"category": "leisure", "status": "fixed", "amount_cents": 2_500},
             *[
@@ -76,7 +77,7 @@ def test_second_campus_is_configuration_only(
     r = client.put("/api/v1/profile", json=profile_body(str(other.id)), headers=auth)
     assert r.status_code == 200
     b = client.get("/api/v1/budget", headers=auth).json()["result"]
-    assert b["expense_total_cents"] == 80_000
+    assert b["expense_total_cents"] == 74_500
 
 
 def test_auth_required(client: TestClient) -> None:
@@ -105,9 +106,13 @@ def test_profile_roundtrip_and_budget(
     assert statuses["internet"] == "not_applicable"
 
     result = client.get("/api/v1/budget", headers=auth).json()["result"]
-    assert result["expense_total_cents"] == 80_000
-    assert result["surplus_cents"] == 20_000
-    assert result["after_savings_cents"] == 10_000
+    # Spec fixture ($800) minus the $55 of personal and leisure the app no longer asks about.
+    assert result["expense_total_cents"] == 74_500
+    assert result["surplus_cents"] == 25_500
+    assert result["after_savings_cents"] == 15_500
+    lines = {line["category"]: line for line in result["lines"]}
+    assert lines["personal"]["counted_cents"] == 0
+    assert lines["leisure"]["status"] == "not_applicable"
     assert result["provisional"] is False
 
 
@@ -158,8 +163,8 @@ def test_search_mode_uses_max_rent(client: TestClient, auth: dict[str, str], utd
     body = profile_body(utd_id, housing={"mode": "search", "max_rent_cents": 60_000})
     body.pop("expected_version", None)
     res = client.post("/api/v1/budget/preview", json=body, headers=auth).json()["result"]
-    assert res["surplus_cents"] == 3_000
-    assert res["savings_gap_cents"] == 7_000
+    assert res["surplus_cents"] == 8_500
+    assert res["savings_gap_cents"] == 1_500
 
 
 def test_utilities_included_in_rent(client: TestClient, auth: dict[str, str], utd_id: str) -> None:
@@ -168,7 +173,7 @@ def test_utilities_included_in_rent(client: TestClient, auth: dict[str, str], ut
         housing={"mode": "existing", "current_rent_cents": 43_000, "utilities_included": "yes"},
     )
     res = client.post("/api/v1/budget/preview", json=body, headers=auth).json()["result"]
-    assert res["expense_total_cents"] == 74_000
+    assert res["expense_total_cents"] == 68_500
 
 
 def test_unknown_category_rejected(client: TestClient, auth: dict[str, str], utd_id: str) -> None:

@@ -18,6 +18,7 @@ from app.schemas.budget import (
 )
 from app.schemas.profile import BudgetSection, DietSection, HousingSection
 from app.services.budget_engine import CampusDefault, compute_budget
+from app.services.expense_categories import NOT_ASKED
 
 
 def derive_expenses(
@@ -31,6 +32,8 @@ def derive_expenses(
     A locked expense entered by the user always wins.
     """
     by_cat = {e.category: e for e in expenses}
+    for key in NOT_ASKED:
+        by_cat[key] = ExpenseInput(category=key, status=ExpenseStatus.not_applicable)
 
     groceries = by_cat.get("groceries")
     if food_plan_weekly_cents is not None and (groceries is None or not groceries.locked):

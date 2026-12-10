@@ -4,7 +4,12 @@ import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ApiError, api } from "@/lib/api";
 import { formatUsd } from "@/lib/money";
-import type { HousingCandidate, HousingRankResult, ProfileOut, ScoreKey } from "@/lib/types";
+import type {
+  HousingCandidate,
+  HousingRankResult,
+  ProfileOut,
+  ScoreKey,
+} from "@/lib/types";
 import { formatDate } from "@/components/DemoBadge";
 import { Explain, RadioGroup } from "@/components/wizard/fields";
 
@@ -16,8 +21,20 @@ const PRIORITIES: readonly (readonly [Priority, string])[] = [
 ];
 const WEIGHTS: Record<Priority, Record<ScoreKey, number> | null> = {
   balanced: null,
-  cost: { affordability: 0.7, commute: 0.1, popularity: 0.1, preference: 0.05, reliability: 0.05 },
-  commute: { affordability: 0.25, commute: 0.55, popularity: 0.1, preference: 0.05, reliability: 0.05 },
+  cost: {
+    affordability: 0.7,
+    commute: 0.1,
+    popularity: 0.1,
+    preference: 0.05,
+    reliability: 0.05,
+  },
+  commute: {
+    affordability: 0.25,
+    commute: 0.55,
+    popularity: 0.1,
+    preference: 0.05,
+    reliability: 0.05,
+  },
 };
 export const SCORE_LABEL: Record<ScoreKey, string> = {
   affordability: "Affordability",
@@ -29,7 +46,7 @@ export const SCORE_LABEL: Record<ScoreKey, string> = {
 export const MODE_LABEL: Record<string, string> = {
   walk: "walk",
   bike: "bike",
-  transit: "transit",
+  transit: "bus",
   car: "drive",
   rideshare: "rideshare",
 };
@@ -67,7 +84,9 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
       <p className="text-sm">
         {ROOM_LABEL[c.room_type] ?? c.room_type}
         {c.commute
-          ? ` · ${c.commute.minutes} min by ${MODE_LABEL[c.commute.mode] ?? c.commute.mode}`
+          ? ` · ${c.commute.minutes} min by ${MODE_LABEL[c.commute.mode] ?? c.commute.mode}${
+              c.commute.mode === "transit" ? " (ride only, walk to the stop not included)" : ""
+            }`
           : " · commute unknown"}
         {` · available ${shortDate(c.available_from)}`}
         {c.available_until ? ` to ${shortDate(c.available_until)}` : ""}
@@ -79,14 +98,22 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
             ? ` (${formatUsd(c.rent_listed_cents ?? 0)} split ${c.occupancy} ways)`
             : ""}
           {c.rent_high_cents !== null ? " (upper end of the range)" : ""}
-          {c.rent_converted_from_weekly ? " (converted from weekly, 52 ÷ 12)" : ""}
+          {c.rent_converted_from_weekly
+            ? " (converted from weekly, 52 ÷ 12)"
+            : ""}
         </dt>
         <dd className="text-right">{formatUsd(c.rent_cents)}</dd>
         <dt>Utilities, {UTIL_LABEL[c.utilities_basis]}</dt>
-        <dd className="text-right">{c.utilities_cents === null ? "Unknown" : formatUsd(c.utilities_cents)}</dd>
+        <dd className="text-right">
+          {c.utilities_cents === null
+            ? "Unknown"
+            : formatUsd(c.utilities_cents)}
+        </dd>
         <dt>Commute cost</dt>
         <dd className="text-right">
-          {c.commute?.monthly_cost_cents == null ? "Unknown" : formatUsd(c.commute.monthly_cost_cents)}
+          {c.commute?.monthly_cost_cents == null
+            ? "Unknown"
+            : formatUsd(c.commute.monthly_cost_cents)}
         </dd>
       </dl>
       <details className="text-sm">
@@ -94,7 +121,9 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
           Why it ranks here<span className="sr-only">: {c.property_name}</span>
         </summary>
         <table className="mt-1 w-full border-collapse text-left">
-          <caption className="sr-only">Score parts for {c.property_name}, from 0 to 100</caption>
+          <caption className="sr-only">
+            Score parts for {c.property_name}, from 0 to 100
+          </caption>
           <thead>
             <tr className="border-b border-line">
               <th scope="col" className="py-1 pr-2">
@@ -114,9 +143,13 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
                 <th scope="row" className="py-1 pr-2 font-normal">
                   {SCORE_LABEL[k]}
                 </th>
-                <td className="money py-1 pr-2 text-right">{v === null ? "No data" : Math.round(v * 100)}</td>
+                <td className="money py-1 pr-2 text-right">
+                  {v === null ? "No data" : Math.round(v * 100)}
+                </td>
                 <td className="money py-1 text-right">
-                  {c.weights_used[k] === undefined ? "Left out" : `${Math.round((c.weights_used[k] ?? 0) * 100)}%`}
+                  {c.weights_used[k] === undefined
+                    ? "Left out"
+                    : `${Math.round((c.weights_used[k] ?? 0) * 100)}%`}
                 </td>
               </tr>
             ))}
@@ -126,7 +159,9 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
               <th scope="row" className="py-1 pr-2 text-left">
                 Overall
               </th>
-              <td className="money py-1 pr-2 text-right font-bold">{Math.round(c.score * 100)}</td>
+              <td className="money py-1 pr-2 text-right font-bold">
+                {Math.round(c.score * 100)}
+              </td>
               <td />
             </tr>
           </tfoot>
@@ -151,7 +186,8 @@ function CandidateCard({ c }: { c: HousingCandidate }) {
 
 const L = (n: number) => `${n} ${n === 1 ? "listing" : "listings"}`;
 const WHY_NONE: Record<string, (n: number) => string> = {
-  over_max_rent: (n) => `Over your rent limit: ${L(n)}. Raising the limit is the quickest fix.`,
+  over_max_rent: (n) =>
+    `Over your rent limit: ${L(n)}. Raising the limit is the quickest fix.`,
   commute_unknown: (n) =>
     `No travel time for the ways you get around: ${L(n)}. These posts give walking or driving times only, so try adding walking or car.`,
   commute_too_long: (n) => `Longer than your commute limit: ${L(n)}.`,
@@ -176,7 +212,9 @@ export function HousingFinder() {
   const [profile, setProfile] = useState<ProfileOut | null>(null);
   const [data, setData] = useState<HousingRankResult | null>(null);
   const [priority, setPriority] = useState<Priority>("balanced");
-  const [state, setState] = useState<"loading" | "empty" | "ready" | "error">("loading");
+  const [state, setState] = useState<"loading" | "empty" | "ready" | "error">(
+    "loading",
+  );
   const [announce, setAnnounce] = useState("");
 
   const load = useCallback((p: Priority) => {
@@ -198,12 +236,18 @@ export function HousingFinder() {
         return load("balanced");
       })
       .then(() => setState("ready"))
-      .catch((err: unknown) => setState(err instanceof ApiError && err.status === 404 ? "empty" : "error"));
+      .catch((err: unknown) =>
+        setState(
+          err instanceof ApiError && err.status === 404 ? "empty" : "error",
+        ),
+      );
   }, [load]);
 
   const changePriority = (p: Priority) => {
     setPriority(p);
-    void load(p).catch(() => setAnnounce("We couldn't update the ranking. Try again."));
+    void load(p).catch(() =>
+      setAnnounce("We couldn't update the ranking. Try again."),
+    );
   };
 
   if (state === "loading") {
@@ -239,8 +283,9 @@ export function HousingFinder() {
       <div className="flex flex-col gap-2">
         <h1 className="text-2xl font-bold">Housing</h1>
         <p className="prose-width">
-          Homes near UTD ranked by cost, commute and what students say, using listings that students posted in
-          UTD groups. Listings aren&apos;t confirmed vacancies: check rent, availability and lease rules with the
+          Homes near UTD ranked by cost, commute and what students say, using
+          listings that students posted in UTD groups. Listings aren&apos;t
+          confirmed vacancies: check rent, availability and lease rules with the
           poster and the property.
         </p>
         {data.demo_data ? (
@@ -251,25 +296,36 @@ export function HousingFinder() {
         ) : (
           <p className="inline-flex flex-wrap items-center gap-2 self-start rounded-[var(--radius-control)] border-2 border-dashed border-line px-3 py-1 text-sm">
             <strong>Sample listings</strong>
-            <span>Copied by hand from UTD student group posts in December 2026, with names and phone numbers removed.</span>
+            <span>
+              Copied by hand from UTD student group posts in December 2026, with
+              names and phone numbers removed.
+            </span>
           </p>
         )}
         <p className="text-sm text-ink-muted">
-          Your limits: {h.max_rent_cents ? `rent up to ${formatUsd(h.max_rent_cents)}` : "no rent limit"}
-          {h.max_commute_minutes ? `, commute up to ${h.max_commute_minutes} min` : ""}
+          Your limits:{" "}
+          {h.max_rent_cents
+            ? `rent up to ${formatUsd(h.max_rent_cents)}`
+            : "no rent limit"}
+          {h.max_commute_minutes
+            ? `, commute up to ${h.max_commute_minutes} min`
+            : ""}
           {h.move_in_date ? `, moving in ${formatDate(h.move_in_date)}` : ""}.{" "}
           <Link href="/onboarding">Change them</Link>
         </p>
       </div>
 
       {data.existing ? (
-        <section aria-labelledby="cur-h" className="panel flex flex-col gap-1 p-4">
+        <section
+          aria-labelledby="cur-h"
+          className="panel flex flex-col gap-1 p-4"
+        >
           <h2 id="cur-h" className="text-xl font-bold">
             Your current home (locked)
           </h2>
           <p className="money">
-            {formatUsd(data.existing.effective_cost_cents)} per month. Your budget uses this. The list below is for
-            comparison.
+            {formatUsd(data.existing.effective_cost_cents)} per month. Your
+            budget uses this. The list below is for comparison.
           </p>
         </section>
       ) : null}
@@ -278,11 +334,18 @@ export function HousingFinder() {
         <h2 id="rank-h" className="text-xl font-bold">
           Ranked homes
         </h2>
-        <RadioGroup legend="What matters most" name="housing-priority" value={priority} options={PRIORITIES} onChange={changePriority} />
+        <RadioGroup
+          legend="What matters most"
+          name="housing-priority"
+          value={priority}
+          options={PRIORITIES}
+          onChange={changePriority}
+        />
         <Explain term="effective cost">
-          Effective cost is your share of the rent, plus utilities and recurring fees, plus what the commute costs each
-          month. We use it to compare homes. Your budget still counts each expense once. Unknown utilities use{" "}
-          {data.utilities_estimate.label}.
+          Effective cost is your share of the rent, plus utilities and recurring
+          fees, plus what the commute costs each month. We use it to compare
+          homes. Your budget still counts each expense once. Unknown utilities
+          use {data.utilities_estimate.label}.
         </Explain>
         {data.candidates.length ? (
           <ol className="flex flex-col gap-4">
@@ -292,14 +355,18 @@ export function HousingFinder() {
           </ol>
         ) : (
           <div className="panel flex flex-col gap-2 p-4">
-            <p>No current listing meets all your limits. Here is what ruled them out:</p>
+            <p>
+              No current listing meets all your limits. Here is what ruled them
+              out:
+            </p>
             <ul className="list-disc pl-6">
               {whyNone(data.exclusions).map((w) => (
                 <li key={w}>{w}</li>
               ))}
             </ul>
             <p>
-              <Link href="/onboarding">Change your answers</Link> or look at the places below.
+              <Link href="/onboarding">Change your answers</Link> or look at the
+              places below.
             </p>
           </div>
         )}
@@ -310,11 +377,19 @@ export function HousingFinder() {
           <h2 id="disc-h" className="text-xl font-bold">
             Places to look into
           </h2>
-          <p className="text-sm text-ink-muted">Students mention these, but there&apos;s no confirmed listing that fits.</p>
+          <p className="text-sm text-ink-muted">
+            Students mention these, but there&apos;s no confirmed listing that
+            fits.
+          </p>
           <ul className="flex flex-col gap-2">
             {data.discovery.map((d) => (
-              <li key={d.property_id} className="flex flex-wrap items-center gap-x-3">
-                <Link href={`/housing/${d.property_id}`}>{d.property_name}</Link>
+              <li
+                key={d.property_id}
+                className="flex flex-wrap items-center gap-x-3"
+              >
+                <Link href={`/housing/${d.property_id}`}>
+                  {d.property_name}
+                </Link>
                 <span className="text-sm text-ink-muted">{d.why}</span>
               </li>
             ))}
@@ -323,7 +398,10 @@ export function HousingFinder() {
       ) : null}
 
       {data.exclusions.length ? (
-        <details className="flex flex-col gap-2">
+        <details
+          className="flex flex-col gap-2"
+          open={data.candidates.length === 0}
+        >
           <summary className="inline-flex min-h-11 cursor-pointer items-center font-bold underline underline-offset-4">
             {data.exclusions.length} listings left out, and why
           </summary>
