@@ -61,4 +61,4 @@ without it.
 - The sample listings expire in early January 2027. For a later demo, add newer posts to
   `data/sample/utd_sample_housing.json` and run `uv run python -m app.cli seed --demo` in `backend/`.
 - Stack: Next.js (frontend), FastAPI and SciPy (backend), PostgreSQL.
-- If you already ran setup before Gemini support was added, run `uv sync` in `backend/` once.
+- If you already ran setup before Gemini support was added, stop `scripts/dev.sh`, then run `uv sync` in `backend/` once.
