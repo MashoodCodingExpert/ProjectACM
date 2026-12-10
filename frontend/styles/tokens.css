@@ -1,0 +1,95 @@
+/* Design tokens (spec section 11.1). Defined once; every component reads these variables.
+   Contrast for every text/background pair is verified in tests/tokens.test.ts. */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --paper: #fbfaf6;
+  --surface: #ffffff;
+  --ink: #14201c;
+  --ink-muted: #4a5751;
+  --pine: #0f4a3c;
+  --on-pine: #fbfaf6;
+  --marigold: #f2b632;
+  --on-marigold: #14201c;
+  --tomato: #c8402b;
+  --mist: #e7ebe4;
+  --border: #7a8781; /* at least 3:1 against paper and surface for control boundaries */
+
+  --seg-housing: #0f4a3c;
+  --seg-food: #3d7a56;
+  --seg-transport: #2b5f8a;
+  --seg-utilities: #6d4f8f;
+  --seg-phone: #8a5a1c;
+  --seg-other: #55626b;
+  --seg-savings: #f2b632;
+  --seg-remaining: #e7ebe4;
+
+  --radius-control: 12px;
+  --radius-panel: 16px;
+  --shadow-1: 0 1px 2px rgb(20 32 28 / 0.08), 0 2px 8px rgb(20 32 28 / 0.06);
+  --duration: 200ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1714;
+    --surface: #17221e;
+    --ink: #edf1ea;
+    --ink-muted: #b4c0b9;
+    --pine: #7cc8ad;
+    --on-pine: #0b1411;
+    --marigold: #f2b632;
+    --on-marigold: #14201c;
+    --tomato: #ff8f78;
+    --mist: #2b3833;
+    --border: #71817a;
+    --seg-housing: #7cc8ad;
+    --seg-food: #9fd08a;
+    --seg-transport: #8ab8e6;
+    --seg-utilities: #c3a6e6;
+    --seg-phone: #e6b77a;
+    --seg-other: #a9b5bc;
+    --seg-savings: #f2b632;
+    --seg-remaining: #2b3833;
+    --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  }
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1714;
+  --surface: #17221e;
+  --ink: #edf1ea;
+  --ink-muted: #b4c0b9;
+  --pine: #7cc8ad;
+  --on-pine: #0b1411;
+  --marigold: #f2b632;
+  --on-marigold: #14201c;
+  --tomato: #ff8f78;
+  --mist: #2b3833;
+  --border: #71817a;
+  --seg-housing: #7cc8ad;
+  --seg-food: #9fd08a;
+  --seg-transport: #8ab8e6;
+  --seg-utilities: #c3a6e6;
+  --seg-phone: #e6b77a;
+  --seg-other: #a9b5bc;
+  --seg-savings: #f2b632;
+  --seg-remaining: #2b3833;
+  --shadow-1: 0 1px 2px rgb(0 0 0 / 0.4);
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --ink-muted: var(--ink);
+    --border: var(--ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration: 0ms;
+  }
+}

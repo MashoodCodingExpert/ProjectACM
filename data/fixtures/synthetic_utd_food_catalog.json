@@ -1,0 +1,2202 @@
+{
+ "_note": "SYNTHETIC demo catalog. Nutrition values are approximate reference figures for development only and must be replaced by a reviewed USDA FoodData Central import. Recipes are drafts written by Claude Code and are NOT approved; a human reviewer must approve each one (spec 4.4).",
+ "ingredient_groups": [
+  {
+   "key": "rice_white_dry",
+   "name": "White rice (dry)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 365,
+    "protein_g": 7.1,
+    "carbs_g": 80,
+    "fat_g": 0.7,
+    "fiber_g": 1.3,
+    "sodium_mg": 5,
+    "calcium_mg": 28,
+    "iron_mg": 0.8,
+    "potassium_mg": 115,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "pasta_dry",
+   "name": "Pasta (dry)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 371,
+    "protein_g": 13,
+    "carbs_g": 75,
+    "fat_g": 1.5,
+    "fiber_g": 3.2,
+    "sodium_mg": 6,
+    "calcium_mg": 21,
+    "iron_mg": 1.3,
+    "potassium_mg": 223,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "oats_rolled",
+   "name": "Rolled oats",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 379,
+    "protein_g": 13.2,
+    "carbs_g": 67.7,
+    "fat_g": 6.5,
+    "fiber_g": 10.1,
+    "sodium_mg": 6,
+    "calcium_mg": 52,
+    "iron_mg": 4.3,
+    "potassium_mg": 362,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "bread_wheat",
+   "name": "Whole wheat bread",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 266,
+    "protein_g": 10.7,
+    "carbs_g": 47.5,
+    "fat_g": 3.4,
+    "fiber_g": 6,
+    "sodium_mg": 450,
+    "calcium_mg": 150,
+    "iron_mg": 3.6,
+    "potassium_mg": 250,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "tortilla_flour",
+   "name": "Flour tortillas",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 304,
+    "protein_g": 8.2,
+    "carbs_g": 50,
+    "fat_g": 7.5,
+    "fiber_g": 3.5,
+    "sodium_mg": 600,
+    "calcium_mg": 140,
+    "iron_mg": 3.5,
+    "potassium_mg": 140,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "eggs",
+   "name": "Eggs",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 143,
+    "protein_g": 12.6,
+    "carbs_g": 0.7,
+    "fat_g": 9.5,
+    "fiber_g": 0,
+    "sodium_mg": 142,
+    "calcium_mg": 56,
+    "iron_mg": 1.75,
+    "potassium_mg": 138,
+    "vitamin_c_mg": 0,
+    "vitamin_d_mcg": 2.0
+   },
+   "diet_tags": [
+    "vegetarian"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "milk_2pct",
+   "name": "Milk, 2%",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 50,
+    "protein_g": 3.3,
+    "carbs_g": 4.8,
+    "fat_g": 2.0,
+    "fiber_g": 0,
+    "sodium_mg": 44,
+    "calcium_mg": 120,
+    "iron_mg": 0.03,
+    "potassium_mg": 140,
+    "vitamin_c_mg": 0.2,
+    "vitamin_d_mcg": 1.1
+   },
+   "diet_tags": [
+    "vegetarian"
+   ],
+   "requires_certification_for": [
+    "kosher"
+   ]
+  },
+  {
+   "key": "yogurt_plain",
+   "name": "Plain yogurt",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 61,
+    "protein_g": 3.5,
+    "carbs_g": 4.7,
+    "fat_g": 3.3,
+    "fiber_g": 0,
+    "sodium_mg": 46,
+    "calcium_mg": 121,
+    "iron_mg": 0.05,
+    "potassium_mg": 155,
+    "vitamin_c_mg": 0.5
+   },
+   "diet_tags": [
+    "vegetarian"
+   ],
+   "requires_certification_for": [
+    "kosher"
+   ]
+  },
+  {
+   "key": "cheese_cheddar",
+   "name": "Cheddar cheese",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 403,
+    "protein_g": 23,
+    "carbs_g": 3.1,
+    "fat_g": 33,
+    "fiber_g": 0,
+    "sodium_mg": 650,
+    "calcium_mg": 710,
+    "iron_mg": 0.1,
+    "potassium_mg": 76,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegetarian"
+   ],
+   "requires_certification_for": [
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "key": "chicken_breast_raw",
+   "name": "Chicken breast (raw)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 120,
+    "protein_g": 22.5,
+    "carbs_g": 0,
+    "fat_g": 2.6,
+    "fiber_g": 0,
+    "sodium_mg": 45,
+    "calcium_mg": 5,
+    "iron_mg": 0.4,
+    "potassium_mg": 334,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [],
+   "requires_certification_for": [
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "key": "chicken_thigh_raw",
+   "name": "Chicken thighs (raw)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 177,
+    "protein_g": 19.7,
+    "carbs_g": 0,
+    "fat_g": 10.9,
+    "fiber_g": 0,
+    "sodium_mg": 84,
+    "calcium_mg": 9,
+    "iron_mg": 0.8,
+    "potassium_mg": 242,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [],
+   "requires_certification_for": [
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "key": "ground_beef_raw",
+   "name": "Ground beef 80/20 (raw)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 254,
+    "protein_g": 17.2,
+    "carbs_g": 0,
+    "fat_g": 20,
+    "fiber_g": 0,
+    "sodium_mg": 66,
+    "calcium_mg": 18,
+    "iron_mg": 1.9,
+    "potassium_mg": 270,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [],
+   "requires_certification_for": [
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "key": "tuna_canned",
+   "name": "Canned tuna in water (drained)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 116,
+    "protein_g": 25.5,
+    "carbs_g": 0,
+    "fat_g": 0.8,
+    "fiber_g": 0,
+    "sodium_mg": 247,
+    "calcium_mg": 11,
+    "iron_mg": 1.5,
+    "potassium_mg": 237,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [],
+   "requires_certification_for": [
+    "kosher"
+   ]
+  },
+  {
+   "key": "tofu_firm",
+   "name": "Firm tofu",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 144,
+    "protein_g": 17.3,
+    "carbs_g": 2.8,
+    "fat_g": 8.7,
+    "fiber_g": 2.3,
+    "sodium_mg": 14,
+    "calcium_mg": 683,
+    "iron_mg": 2.7,
+    "potassium_mg": 237,
+    "vitamin_c_mg": 0.2
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "black_beans_canned",
+   "name": "Black beans (canned, drained)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 91,
+    "protein_g": 6,
+    "carbs_g": 16.6,
+    "fat_g": 0.3,
+    "fiber_g": 6.9,
+    "sodium_mg": 200,
+    "calcium_mg": 35,
+    "iron_mg": 1.9,
+    "potassium_mg": 300,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "chickpeas_canned",
+   "name": "Chickpeas (canned, drained)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 139,
+    "protein_g": 7,
+    "carbs_g": 22.5,
+    "fat_g": 2.6,
+    "fiber_g": 6.4,
+    "sodium_mg": 240,
+    "calcium_mg": 43,
+    "iron_mg": 1.3,
+    "potassium_mg": 180,
+    "vitamin_c_mg": 0.5
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "lentils_dry",
+   "name": "Lentils (dry)",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 352,
+    "protein_g": 24.6,
+    "carbs_g": 63,
+    "fat_g": 1.1,
+    "fiber_g": 10.7,
+    "sodium_mg": 6,
+    "calcium_mg": 35,
+    "iron_mg": 6.5,
+    "potassium_mg": 677,
+    "vitamin_c_mg": 4.5
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "peanut_butter",
+   "name": "Peanut butter",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 588,
+    "protein_g": 25,
+    "carbs_g": 20,
+    "fat_g": 50,
+    "fiber_g": 6,
+    "sodium_mg": 430,
+    "calcium_mg": 49,
+    "iron_mg": 1.9,
+    "potassium_mg": 649,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "potatoes",
+   "name": "Potatoes",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 77,
+    "protein_g": 2,
+    "carbs_g": 17.5,
+    "fat_g": 0.1,
+    "fiber_g": 2.2,
+    "sodium_mg": 6,
+    "calcium_mg": 12,
+    "iron_mg": 0.8,
+    "potassium_mg": 425,
+    "vitamin_c_mg": 19.7
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "onions",
+   "name": "Onions",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 40,
+    "protein_g": 1.1,
+    "carbs_g": 9.3,
+    "fat_g": 0.1,
+    "fiber_g": 1.7,
+    "sodium_mg": 4,
+    "calcium_mg": 23,
+    "iron_mg": 0.2,
+    "potassium_mg": 146,
+    "vitamin_c_mg": 7.4
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "carrots",
+   "name": "Carrots",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 41,
+    "protein_g": 0.9,
+    "carbs_g": 9.6,
+    "fat_g": 0.2,
+    "fiber_g": 2.8,
+    "sodium_mg": 69,
+    "calcium_mg": 33,
+    "iron_mg": 0.3,
+    "potassium_mg": 320,
+    "vitamin_c_mg": 5.9
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "broccoli_frozen",
+   "name": "Frozen broccoli",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 28,
+    "protein_g": 3,
+    "carbs_g": 5,
+    "fat_g": 0.3,
+    "fiber_g": 3,
+    "sodium_mg": 24,
+    "calcium_mg": 50,
+    "iron_mg": 0.6,
+    "potassium_mg": 250,
+    "vitamin_c_mg": 50
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "spinach",
+   "name": "Fresh spinach",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 23,
+    "protein_g": 2.9,
+    "carbs_g": 3.6,
+    "fat_g": 0.4,
+    "fiber_g": 2.2,
+    "sodium_mg": 79,
+    "calcium_mg": 99,
+    "iron_mg": 2.7,
+    "potassium_mg": 558,
+    "vitamin_c_mg": 28
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "bell_pepper",
+   "name": "Bell pepper",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 26,
+    "protein_g": 1,
+    "carbs_g": 6,
+    "fat_g": 0.3,
+    "fiber_g": 2.1,
+    "sodium_mg": 4,
+    "calcium_mg": 7,
+    "iron_mg": 0.4,
+    "potassium_mg": 211,
+    "vitamin_c_mg": 128
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "tomatoes_canned",
+   "name": "Canned diced tomatoes",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 32,
+    "protein_g": 1.6,
+    "carbs_g": 7,
+    "fat_g": 0.3,
+    "fiber_g": 1.9,
+    "sodium_mg": 140,
+    "calcium_mg": 34,
+    "iron_mg": 1.3,
+    "potassium_mg": 191,
+    "vitamin_c_mg": 12.6
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "bananas",
+   "name": "Bananas",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 89,
+    "protein_g": 1.1,
+    "carbs_g": 22.8,
+    "fat_g": 0.3,
+    "fiber_g": 2.6,
+    "sodium_mg": 1,
+    "calcium_mg": 5,
+    "iron_mg": 0.3,
+    "potassium_mg": 358,
+    "vitamin_c_mg": 8.7
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "apples",
+   "name": "Apples",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 52,
+    "protein_g": 0.3,
+    "carbs_g": 13.8,
+    "fat_g": 0.2,
+    "fiber_g": 2.4,
+    "sodium_mg": 1,
+    "calcium_mg": 6,
+    "iron_mg": 0.1,
+    "potassium_mg": 107,
+    "vitamin_c_mg": 4.6
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "mixed_veg_frozen",
+   "name": "Frozen mixed vegetables",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 72,
+    "protein_g": 3.3,
+    "carbs_g": 13.5,
+    "fat_g": 0.5,
+    "fiber_g": 4,
+    "sodium_mg": 47,
+    "calcium_mg": 25,
+    "iron_mg": 0.9,
+    "potassium_mg": 212,
+    "vitamin_c_mg": 9
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "vegetable_oil",
+   "name": "Vegetable oil",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 884,
+    "protein_g": 0,
+    "carbs_g": 0,
+    "fat_g": 100,
+    "fiber_g": 0,
+    "sodium_mg": 0,
+    "calcium_mg": 0,
+    "iron_mg": 0,
+    "potassium_mg": 0,
+    "vitamin_c_mg": 0,
+    "vitamin_d_mcg": 0.0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "salsa",
+   "name": "Salsa",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 36,
+    "protein_g": 1.5,
+    "carbs_g": 7,
+    "fat_g": 0.2,
+    "fiber_g": 1.8,
+    "sodium_mg": 711,
+    "calcium_mg": 30,
+    "iron_mg": 0.4,
+    "potassium_mg": 275,
+    "vitamin_c_mg": 4
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  },
+  {
+   "key": "soy_sauce",
+   "name": "Soy sauce",
+   "preparation_state": "raw",
+   "nutrients_per_100g": {
+    "energy_kcal": 53,
+    "protein_g": 8.1,
+    "carbs_g": 4.9,
+    "fat_g": 0.6,
+    "fiber_g": 0.8,
+    "sodium_mg": 5493,
+    "calcium_mg": 33,
+    "iron_mg": 1.5,
+    "potassium_mg": 435,
+    "vitamin_c_mg": 0
+   },
+   "diet_tags": [
+    "vegan"
+   ],
+   "requires_certification_for": []
+  }
+ ],
+ "recipes": [
+  {
+   "key": "oats_banana_pb",
+   "name": "Peanut butter banana oatmeal",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 10,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "oats_rolled",
+     "edible_grams": 80
+    },
+    {
+     "group": "milk_2pct",
+     "edible_grams": 240
+    },
+    {
+     "group": "bananas",
+     "edible_grams": 100
+    },
+    {
+     "group": "peanut_butter",
+     "edible_grams": 16
+    }
+   ],
+   "instructions": [
+    "Microwave oats with milk for 2 to 3 minutes, stirring halfway.",
+    "Top with sliced banana and peanut butter."
+   ],
+   "storage_note": "Eat right away."
+  },
+  {
+   "key": "scrambled_eggs_toast",
+   "name": "Scrambled eggs with spinach and toast",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 10,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "eggs",
+     "edible_grams": 150
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 70
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 5
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    }
+   ],
+   "instructions": [
+    "Wilt spinach in oil over medium heat.",
+    "Add beaten eggs and stir until fully set, with no runny egg.",
+    "Serve with toast."
+   ],
+   "storage_note": "Cook eggs until firm. Eat right away."
+  },
+  {
+   "key": "yogurt_oats_apple",
+   "name": "Yogurt bowl with oats and apple",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 5,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "yogurt_plain",
+     "edible_grams": 200
+    },
+    {
+     "group": "oats_rolled",
+     "edible_grams": 50
+    },
+    {
+     "group": "apples",
+     "edible_grams": 120
+    }
+   ],
+   "instructions": [
+    "Chop the apple.",
+    "Layer yogurt, oats and apple in a bowl."
+   ],
+   "storage_note": "Keep yogurt refrigerated; eat within 2 hours once out."
+  },
+  {
+   "key": "pb_banana_toast",
+   "name": "Peanut butter banana toast",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 5,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "bread_wheat",
+     "edible_grams": 80
+    },
+    {
+     "group": "peanut_butter",
+     "edible_grams": 32
+    },
+    {
+     "group": "bananas",
+     "edible_grams": 120
+    }
+   ],
+   "instructions": [
+    "Toast the bread if you like.",
+    "Spread peanut butter and top with sliced banana."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "veggie_egg_burrito",
+   "name": "Veggie egg breakfast burrito",
+   "allowed_slots": [
+    "breakfast",
+    "main"
+   ],
+   "cuisine_tags": [
+    "mexican"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "eggs",
+     "edible_grams": 100
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 60
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 40
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 20
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 5
+    }
+   ],
+   "instructions": [
+    "Soften diced pepper in oil.",
+    "Add beaten eggs and cook until fully set.",
+    "Fill tortillas with eggs, cheese and salsa."
+   ],
+   "storage_note": "Refrigerate leftovers within 2 hours; use within 3 days."
+  },
+  {
+   "key": "tofu_scramble",
+   "name": "Tofu scramble with toast",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tofu_firm",
+     "edible_grams": 150
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 40
+    },
+    {
+     "group": "onions",
+     "edible_grams": 40
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 60
+    }
+   ],
+   "instructions": [
+    "Cook diced onion in oil until soft.",
+    "Crumble in tofu and cook 5 minutes.",
+    "Stir in spinach until wilted. Serve with toast."
+   ],
+   "storage_note": "Refrigerate leftover tofu covered; use within 3 days."
+  },
+  {
+   "key": "potato_egg_hash",
+   "name": "Potato and egg hash",
+   "allowed_slots": [
+    "breakfast",
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "potatoes",
+     "edible_grams": 250
+    },
+    {
+     "group": "eggs",
+     "edible_grams": 100
+    },
+    {
+     "group": "onions",
+     "edible_grams": 50
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Dice potatoes small and fry in oil 12 to 15 minutes until tender.",
+    "Add onion and cook 3 minutes.",
+    "Push aside, cook eggs until fully set, and mix."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "banana_oat_pancakes",
+   "name": "Banana oat pancakes",
+   "allowed_slots": [
+    "breakfast"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "oats_rolled",
+     "edible_grams": 70
+    },
+    {
+     "group": "eggs",
+     "edible_grams": 100
+    },
+    {
+     "group": "bananas",
+     "edible_grams": 120
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 5
+    }
+   ],
+   "instructions": [
+    "Mash banana; mix with eggs and oats.",
+    "Cook small pancakes in oiled pan 2 to 3 minutes per side until set in the middle."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "chicken_rice_broccoli",
+   "name": "Chicken, rice and broccoli bowl",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american",
+    "asian"
+   ],
+   "prep_minutes": 30,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "chicken_breast_raw",
+     "edible_grams": 150
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 90
+    },
+    {
+     "group": "broccoli_frozen",
+     "edible_grams": 150
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 15
+    }
+   ],
+   "instructions": [
+    "Cook rice.",
+    "Cook sliced chicken in oil until it reaches 165\u00b0F (74\u00b0C) inside.",
+    "Steam or pan-cook broccoli; toss everything with soy sauce."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days. Reheat to 165\u00b0F."
+  },
+  {
+   "key": "chicken_fajita_bowl",
+   "name": "Chicken fajita rice bowl",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mexican"
+   ],
+   "prep_minutes": 30,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "chicken_breast_raw",
+     "edible_grams": 140
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 80
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 100
+    },
+    {
+     "group": "onions",
+     "edible_grams": 60
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 50
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Cook rice.",
+    "Cook chicken strips in oil to 165\u00b0F (74\u00b0C).",
+    "Add peppers and onions, cook until soft. Serve over rice with salsa."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "beef_pasta_tomato",
+   "name": "Beef and tomato pasta",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "italian"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "ground_beef_raw",
+     "edible_grams": 100
+    },
+    {
+     "group": "pasta_dry",
+     "edible_grams": 100
+    },
+    {
+     "group": "tomatoes_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "onions",
+     "edible_grams": 50
+    }
+   ],
+   "instructions": [
+    "Boil pasta.",
+    "Brown beef with onion until no pink remains (160\u00b0F / 71\u00b0C).",
+    "Add tomatoes, simmer 10 minutes, toss with pasta."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "beef_tacos",
+   "name": "Beef tacos",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mexican"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "ground_beef_raw",
+     "edible_grams": 100
+    },
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 50
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 20
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 50
+    }
+   ],
+   "instructions": [
+    "Brown beef until no pink remains (160\u00b0F / 71\u00b0C).",
+    "Warm tortillas; fill with beef, diced pepper, cheese and salsa."
+   ],
+   "storage_note": "Refrigerate filling within 2 hours; use within 3 days."
+  },
+  {
+   "key": "tuna_pasta",
+   "name": "Tuna and vegetable pasta",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "italian"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tuna_canned",
+     "edible_grams": 113
+    },
+    {
+     "group": "pasta_dry",
+     "edible_grams": 100
+    },
+    {
+     "group": "mixed_veg_frozen",
+     "edible_grams": 100
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Boil pasta, adding frozen vegetables for the last 4 minutes.",
+    "Drain and toss with tuna and oil."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 2 days."
+  },
+  {
+   "key": "tuna_rice_bowl",
+   "name": "Tuna rice bowl",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "asian"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tuna_canned",
+     "edible_grams": 113
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 80
+    },
+    {
+     "group": "carrots",
+     "edible_grams": 60
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 10
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 5
+    }
+   ],
+   "instructions": [
+    "Cook rice.",
+    "Grate carrot.",
+    "Top rice with tuna and carrot; dress with soy sauce and oil."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 2 days."
+  },
+  {
+   "key": "lentil_curry",
+   "name": "Lentil and spinach curry with rice",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "indian"
+   ],
+   "prep_minutes": 40,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "lentils_dry",
+     "edible_grams": 80
+    },
+    {
+     "group": "tomatoes_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "onions",
+     "edible_grams": 60
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 50
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 70
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Cook onion in oil until soft.",
+    "Add rinsed lentils, tomatoes and 2 cups water; simmer 25 minutes.",
+    "Stir in spinach. Serve with rice."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "black_bean_rice",
+   "name": "Black beans and rice",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mexican"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 240
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 80
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 60
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 60
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 5
+    }
+   ],
+   "instructions": [
+    "Cook rice.",
+    "Warm beans with diced pepper in oil.",
+    "Serve over rice with salsa."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "chickpea_spinach_stew",
+   "name": "Chickpea and spinach stew",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mediterranean"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "chickpeas_canned",
+     "edible_grams": 250
+    },
+    {
+     "group": "tomatoes_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 60
+    },
+    {
+     "group": "onions",
+     "edible_grams": 50
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 60
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Cook onion in oil.",
+    "Add chickpeas and tomatoes; simmer 15 minutes.",
+    "Stir in spinach. Serve with bread."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "tofu_stir_fry",
+   "name": "Tofu vegetable stir-fry",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "asian"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tofu_firm",
+     "edible_grams": 150
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 80
+    },
+    {
+     "group": "mixed_veg_frozen",
+     "edible_grams": 150
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 15
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Cook rice.",
+    "Fry cubed tofu in oil until golden.",
+    "Add vegetables and soy sauce; cook until hot."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "veggie_pasta_cheese",
+   "name": "Broccoli cheddar pasta",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "pasta_dry",
+     "edible_grams": 100
+    },
+    {
+     "group": "broccoli_frozen",
+     "edible_grams": 150
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 30
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "onions",
+     "edible_grams": 40
+    }
+   ],
+   "instructions": [
+    "Boil pasta with broccoli for the last 4 minutes.",
+    "Cook onion in oil; toss with pasta and grated cheese."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "bean_cheese_quesadilla",
+   "name": "Bean and cheese quesadilla",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mexican"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 40
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 40
+    }
+   ],
+   "instructions": [
+    "Fill tortillas with mashed beans and cheese.",
+    "Cook in a dry pan 2 to 3 minutes per side. Serve with salsa."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "egg_fried_rice",
+   "name": "Vegetable egg fried rice",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "asian"
+   ],
+   "prep_minutes": 25,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 90
+    },
+    {
+     "group": "eggs",
+     "edible_grams": 100
+    },
+    {
+     "group": "mixed_veg_frozen",
+     "edible_grams": 100
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 15
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Cook rice (cooled rice works best).",
+    "Fry vegetables in oil, add rice, then push aside and scramble eggs until set.",
+    "Mix with soy sauce."
+   ],
+   "storage_note": "Cool rice quickly and refrigerate within 1 hour; use within 1 day."
+  },
+  {
+   "key": "chicken_potato_traybake",
+   "name": "Chicken and potato traybake",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 45,
+   "equipment": [
+    "oven"
+   ],
+   "ingredients": [
+    {
+     "group": "chicken_thigh_raw",
+     "edible_grams": 180
+    },
+    {
+     "group": "potatoes",
+     "edible_grams": 250
+    },
+    {
+     "group": "carrots",
+     "edible_grams": 100
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    }
+   ],
+   "instructions": [
+    "Heat oven to 425\u00b0F (220\u00b0C).",
+    "Toss chopped potatoes, carrots and chicken with oil.",
+    "Roast 35 to 40 minutes until chicken reaches 165\u00b0F (74\u00b0C)."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "potato_lentil_soup",
+   "name": "Potato lentil soup with bread",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 40,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "lentils_dry",
+     "edible_grams": 70
+    },
+    {
+     "group": "potatoes",
+     "edible_grams": 200
+    },
+    {
+     "group": "carrots",
+     "edible_grams": 80
+    },
+    {
+     "group": "onions",
+     "edible_grams": 60
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 50
+    }
+   ],
+   "instructions": [
+    "Cook onion and carrot in oil.",
+    "Add lentils, diced potato and 3 cups water; simmer 25 minutes.",
+    "Serve with bread."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "pb_noodles",
+   "name": "Peanut noodles with vegetables",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "asian"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "pasta_dry",
+     "edible_grams": 100
+    },
+    {
+     "group": "peanut_butter",
+     "edible_grams": 32
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 15
+    },
+    {
+     "group": "carrots",
+     "edible_grams": 60
+    },
+    {
+     "group": "broccoli_frozen",
+     "edible_grams": 100
+    }
+   ],
+   "instructions": [
+    "Boil pasta with broccoli for the last 4 minutes.",
+    "Whisk peanut butter, soy sauce and a little hot water.",
+    "Toss with pasta and grated carrot."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 3 days."
+  },
+  {
+   "key": "tuna_melt",
+   "name": "Tuna melt with spinach",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "bread_wheat",
+     "edible_grams": 100
+    },
+    {
+     "group": "tuna_canned",
+     "edible_grams": 113
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 30
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    }
+   ],
+   "instructions": [
+    "Mix tuna with spinach.",
+    "Make sandwiches with cheese and toast in a pan until cheese melts."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "chicken_wrap",
+   "name": "Chicken and yogurt wrap",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mediterranean"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "chicken_breast_raw",
+     "edible_grams": 120
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    },
+    {
+     "group": "yogurt_plain",
+     "edible_grams": 50
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 50
+    }
+   ],
+   "instructions": [
+    "Cook chicken strips to 165\u00b0F (74\u00b0C).",
+    "Fill tortillas with chicken, spinach, pepper and yogurt."
+   ],
+   "storage_note": "Refrigerate cooked chicken within 2 hours; use within 3 days."
+  },
+  {
+   "key": "chili_beef_beans",
+   "name": "Beef and bean chili with rice",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 35,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "ground_beef_raw",
+     "edible_grams": 100
+    },
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "tomatoes_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "onions",
+     "edible_grams": 50
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 60
+    }
+   ],
+   "instructions": [
+    "Brown beef with onion until no pink remains (160\u00b0F / 71\u00b0C).",
+    "Add beans and tomatoes; simmer 20 minutes.",
+    "Serve with rice."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "veggie_chili",
+   "name": "Two-bean veggie chili with rice",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 35,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "chickpeas_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "tomatoes_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 80
+    },
+    {
+     "group": "onions",
+     "edible_grams": 50
+    },
+    {
+     "group": "rice_white_dry",
+     "edible_grams": 60
+    }
+   ],
+   "instructions": [
+    "Cook onion and pepper until soft.",
+    "Add beans, chickpeas and tomatoes; simmer 20 minutes.",
+    "Serve with rice."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 4 days."
+  },
+  {
+   "key": "baked_potato_beans",
+   "name": "Loaded potato with beans and cheese",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "potatoes",
+     "edible_grams": 350
+    },
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 120
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 30
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 40
+    }
+   ],
+   "instructions": [
+    "Prick potatoes and microwave 8 to 10 minutes until soft.",
+    "Top with warmed beans, cheese and salsa."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "spinach_egg_pasta",
+   "name": "Spinach and egg pasta",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "italian"
+   ],
+   "prep_minutes": 20,
+   "equipment": [
+    "stove"
+   ],
+   "ingredients": [
+    {
+     "group": "pasta_dry",
+     "edible_grams": 100
+    },
+    {
+     "group": "eggs",
+     "edible_grams": 100
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 60
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 20
+    }
+   ],
+   "instructions": [
+    "Boil pasta.",
+    "Wilt spinach in oil, add beaten eggs and cook until fully set.",
+    "Toss with pasta and cheese."
+   ],
+   "storage_note": "Refrigerate within 2 hours; use within 2 days."
+  },
+  {
+   "key": "tuna_bean_wrap",
+   "name": "Tuna and black bean wraps",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "tex_mex"
+   ],
+   "prep_minutes": 10,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "tuna_canned",
+     "edible_grams": 120
+    },
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 80
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 40
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    }
+   ],
+   "instructions": [
+    "Drain and rinse the beans; drain the tuna.",
+    "Fill the tortillas with tuna, beans, spinach and salsa, then roll up."
+   ],
+   "storage_note": "Keep leftover filling refrigerated and eat within 2 days."
+  },
+  {
+   "key": "chickpea_tuna_salad",
+   "name": "Chickpea tuna salad",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mediterranean"
+   ],
+   "prep_minutes": 10,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "chickpeas_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "tuna_canned",
+     "edible_grams": 100
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 80
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 60
+    }
+   ],
+   "instructions": [
+    "Drain and rinse the chickpeas; drain the tuna.",
+    "Dice the pepper and mix everything with the oil.",
+    "Serve with the bread."
+   ],
+   "storage_note": "Refrigerate leftovers and eat within 2 days."
+  },
+  {
+   "key": "chickpea_smash_sandwich",
+   "name": "Smashed chickpea sandwich",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "mediterranean"
+   ],
+   "prep_minutes": 10,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "bread_wheat",
+     "edible_grams": 100
+    },
+    {
+     "group": "chickpeas_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "vegetable_oil",
+     "edible_grams": 10
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 50
+    }
+   ],
+   "instructions": [
+    "Drain the chickpeas and mash them with a fork and the oil.",
+    "Spread on bread and add spinach and sliced pepper."
+   ],
+   "storage_note": "Refrigerate leftover filling and eat within 3 days."
+  },
+  {
+   "key": "black_bean_salsa_bowl",
+   "name": "Black bean salsa bowl with cheese",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "tex_mex"
+   ],
+   "prep_minutes": 10,
+   "equipment": [],
+   "ingredients": [
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "bell_pepper",
+     "edible_grams": 80
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 60
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 30
+    },
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 45
+    }
+   ],
+   "instructions": [
+    "Drain and rinse the beans.",
+    "Mix with diced pepper and salsa, top with cheese.",
+    "Tear the tortilla to scoop."
+   ],
+   "storage_note": "Refrigerate leftovers and eat within 2 days."
+  },
+  {
+   "key": "bean_cheese_burrito",
+   "name": "Microwave bean and cheese burritos",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "tex_mex"
+   ],
+   "prep_minutes": 10,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "black_beans_canned",
+     "edible_grams": 150
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 30
+    },
+    {
+     "group": "salsa",
+     "edible_grams": 40
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 30
+    }
+   ],
+   "instructions": [
+    "Mash the drained beans and spread on the tortillas.",
+    "Add cheese and spinach, roll up and microwave 1 to 2 minutes until hot.",
+    "Serve with salsa."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "potato_tuna_broccoli",
+   "name": "Microwave potato with tuna and broccoli",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 15,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "potatoes",
+     "edible_grams": 300
+    },
+    {
+     "group": "tuna_canned",
+     "edible_grams": 100
+    },
+    {
+     "group": "broccoli_frozen",
+     "edible_grams": 120
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 20
+    }
+   ],
+   "instructions": [
+    "Prick the potato and microwave 8 to 10 minutes until soft.",
+    "Microwave the broccoli in a covered bowl for 3 to 4 minutes.",
+    "Top the potato with tuna, broccoli and cheese."
+   ],
+   "storage_note": null
+  },
+  {
+   "key": "egg_spinach_wrap",
+   "name": "Microwave egg and spinach wrap",
+   "allowed_slots": [
+    "breakfast",
+    "main"
+   ],
+   "cuisine_tags": [
+    "american"
+   ],
+   "prep_minutes": 10,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "eggs",
+     "edible_grams": 150
+    },
+    {
+     "group": "tortilla_flour",
+     "edible_grams": 90
+    },
+    {
+     "group": "spinach",
+     "edible_grams": 40
+    },
+    {
+     "group": "cheese_cheddar",
+     "edible_grams": 20
+    }
+   ],
+   "instructions": [
+    "Beat the eggs in a microwave-safe bowl with the spinach.",
+    "Microwave 1 minute, stir, then 30 to 60 seconds more until fully set.",
+    "Wrap in the tortillas with cheese."
+   ],
+   "storage_note": "Cook eggs until firm; eat right away."
+  },
+  {
+   "key": "chickpea_veg_soy_bowl",
+   "name": "Microwave chickpea and vegetable bowl",
+   "allowed_slots": [
+    "main"
+   ],
+   "cuisine_tags": [
+    "asian"
+   ],
+   "prep_minutes": 10,
+   "equipment": [
+    "microwave"
+   ],
+   "ingredients": [
+    {
+     "group": "chickpeas_canned",
+     "edible_grams": 200
+    },
+    {
+     "group": "mixed_veg_frozen",
+     "edible_grams": 150
+    },
+    {
+     "group": "soy_sauce",
+     "edible_grams": 15
+    },
+    {
+     "group": "bread_wheat",
+     "edible_grams": 60
+    }
+   ],
+   "instructions": [
+    "Microwave the vegetables in a covered bowl for 4 minutes.",
+    "Add the drained chickpeas and microwave 1 minute more.",
+    "Season with soy sauce and serve with bread."
+   ],
+   "storage_note": null
+  }
+ ]
+}

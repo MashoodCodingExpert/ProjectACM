@@ -1,0 +1,238 @@
+{
+ "_note": "SYNTHETIC. Invented properties, addresses and commute times for development and tests only.",
+ "properties": [
+  {
+   "name": "Example Apartments",
+   "aliases": [
+    "example apts",
+    "the example"
+   ],
+   "address": "100 Example Way (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "walk": 12,
+    "bike": 5,
+    "transit": 10,
+    "car": 4
+   },
+   "distance_miles": 0.6,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Demo Ridge Apartments",
+   "aliases": [
+    "demo ridge"
+   ],
+   "address": "220 Demo Ridge Dr (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "walk": 25,
+    "bike": 9,
+    "transit": 15,
+    "car": 6
+   },
+   "distance_miles": 1.2,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Sample Creek Apartments",
+   "aliases": [
+    "sample creek"
+   ],
+   "address": "310 Sample Creek Rd (synthetic)",
+   "permitted_occupants": 3,
+   "commute": {
+    "walk": 40,
+    "bike": 14,
+    "transit": 22,
+    "car": 8
+   },
+   "distance_miles": 2.0,
+   "car_parking_cents": 2500
+  },
+  {
+   "name": "Testwood Village",
+   "aliases": [
+    "testwood"
+   ],
+   "address": "415 Testwood Ln (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "bike": 12,
+    "transit": 20,
+    "car": 7
+   },
+   "distance_miles": 1.8,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Placeholder Point Apartments",
+   "aliases": [
+    "placeholder point"
+   ],
+   "address": "530 Placeholder Pkwy (synthetic)",
+   "permitted_occupants": 2,
+   "commute": {
+    "walk": 55,
+    "bike": 18,
+    "transit": 30,
+    "car": 10
+   },
+   "distance_miles": 2.9,
+   "car_parking_cents": 3000
+  },
+  {
+   "name": "Fixture Commons",
+   "aliases": [
+    "fixture commons apts"
+   ],
+   "address": "640 Fixture Blvd (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "walk": 18,
+    "bike": 7,
+    "transit": 12,
+    "car": 5
+   },
+   "distance_miles": 0.9,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Synthetic Square Apartments",
+   "aliases": [
+    "synthetic square"
+   ],
+   "address": "750 Synthetic Ave (synthetic)",
+   "permitted_occupants": 3,
+   "commute": {
+    "transit": 35,
+    "car": 12
+   },
+   "distance_miles": 4.1,
+   "car_parking_cents": 2000
+  },
+  {
+   "name": "Specimen Lofts",
+   "aliases": [
+    "specimen"
+   ],
+   "address": "860 Specimen St (synthetic)",
+   "permitted_occupants": 2,
+   "commute": {
+    "walk": 30,
+    "bike": 11,
+    "transit": 18,
+    "car": 7
+   },
+   "distance_miles": 1.5,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Prototype Place Apartments",
+   "aliases": [
+    "prototype place"
+   ],
+   "address": "970 Prototype Ct (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "bike": 20,
+    "transit": 40,
+    "car": 14
+   },
+   "distance_miles": 5.0,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Dummy Oaks Townhomes",
+   "aliases": [
+    "dummy oaks"
+   ],
+   "address": "1080 Dummy Oaks Trl (synthetic)",
+   "permitted_occupants": 5,
+   "commute": {
+    "car": 15
+   },
+   "distance_miles": 6.2,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Sandbox Station Apartments",
+   "aliases": [
+    "sandbox station"
+   ],
+   "address": "1190 Sandbox Station Way (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "walk": 35,
+    "bike": 12,
+    "transit": 16,
+    "car": 8
+   },
+   "distance_miles": 1.9,
+   "car_parking_cents": 1500
+  },
+  {
+   "name": "Mock Meadows Apartments",
+   "aliases": [
+    "mock meadows"
+   ],
+   "address": "1200 Mock Meadows Dr (synthetic)",
+   "permitted_occupants": null,
+   "commute": {
+    "walk": 45,
+    "bike": 15,
+    "transit": 25,
+    "car": 9
+   },
+   "distance_miles": 2.4,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Placeholder Park Apartments",
+   "aliases": [
+    "placeholder park"
+   ],
+   "address": "1310 Placeholder Park Ln (synthetic)",
+   "permitted_occupants": 3,
+   "commute": {
+    "walk": 50,
+    "bike": 17,
+    "transit": 28,
+    "car": 10
+   },
+   "distance_miles": 2.7,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Stub Street Residences",
+   "aliases": [
+    "stub street"
+   ],
+   "address": "1420 Stub St (synthetic)",
+   "permitted_occupants": 2,
+   "commute": {
+    "walk": 20,
+    "bike": 8,
+    "transit": 14,
+    "car": 6
+   },
+   "distance_miles": 1.1,
+   "car_parking_cents": 0
+  },
+  {
+   "name": "Fake Falls Flats",
+   "aliases": [
+    "fake falls"
+   ],
+   "address": "1530 Fake Falls Rd (synthetic)",
+   "permitted_occupants": 4,
+   "commute": {
+    "bike": 25,
+    "transit": 45,
+    "car": 16
+   },
+   "distance_miles": 7.0,
+   "car_parking_cents": 0
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+  "_note": "REAL sample listings, transcribed by hand from screenshots of UTD student group posts the project owner shared on 2026-12-09. Names, phone numbers and other contact details were removed before transcription. Listings are discovery leads: availability, rent and lease terms must be confirmed with the poster. Posts that name no property are left out.",
+  "source": {
+    "external_id": "owner-shared-student-posts-2026-12",
+    "label": "Student group housing posts shared by the project owner (Dec 2026)",
+    "access_basis": "Shared by the project owner from student groups he belongs to, for a class demo. Contact details removed."
+  },
+  "properties": [
+    {
+      "key": "northside",
+      "name": "Northside Apartments",
+      "address": "3000 Northside Blvd, Richardson, TX 75080",
+      "aliases": ["northside", "northside apartment", "northside apts"],
+      "address_source": "Apartment listing sites (apartments.com, padmapper), checked 2026-12-09",
+      "commute": [
+        {"mode": "walk", "minutes": 13, "miles": 0.7, "cost_cents": 0, "confidence": 0.6,
+         "source": "TravelTime walking estimate on the TWU off-campus housing listing, page copy dated 2026-12-01"}
+      ]
+    },
+    {
+      "key": "eof",
+      "name": "Estates on Frankford",
+      "address": "7575 Frankford Rd, Dallas, TX 75252",
+      "aliases": ["eof", "estates on frankford"],
+      "address_source": "UMoveFree apartment listing, checked 2026-12-09",
+      "commute": []
+    },
+    {
+      "key": "pearl",
+      "name": "The Pearl on Frankford",
+      "address": "7421 Frankford Rd, Dallas, TX 75252",
+      "aliases": ["pearl", "pearl on frankford", "grandea northland", "7421 on frankford"],
+      "address_source": "homes.com lists The Pearl on Frankford at 7421 Frankford Rd; a Dec 7 post gives the same address for Grandea Northland, so both names are treated as one property",
+      "commute": [
+        {"mode": "walk", "minutes": 44, "miles": 2.3, "cost_cents": 0, "confidence": 0.6,
+         "source": "TravelTime walking estimate on the TWU off-campus housing listing"}
+      ]
+    },
+    {
+      "key": "maa_highlands_north",
+      "name": "MAA Highlands North",
+      "address": "16500 Lauder Ln, Dallas, TX 75248",
+      "aliases": ["highlands north", "maa highlands north"],
+      "address_source": "Address stated in the Dec 8 post; matches maac.com",
+      "commute": [
+        {"mode": "car", "minutes": 5, "miles": 1.5, "cost_cents": null, "confidence": 0.3,
+         "source": "Stated in the poster's own words (\"1.5 miles from UTD, about 5 min drive\")"}
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "wa-01", "group": "WhatsApp: UTD Friendship Bridge", "published": "2026-12-01", "published_note": "on or before Dec 1, 2026",
+      "listing_type": "wanted", "mention_type": "neutral", "properties": ["eof", "pearl"],
+      "text": "Preferably in EOF / pearl\n\nHi everyone! I'm looking for a private room for 6 months, from jan 2027 to june 2027\n\nIf you have a spot or know someone who does, please DM me. Thank you so much!",
+      "listings": []
+    },
+    {
+      "id": "wa-02", "group": "WhatsApp: UTD Friendship Bridge", "published": "2026-12-01", "published_note": "on or before Dec 1, 2026",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["eof"],
+      "text": "Shared Room Accommodation Available\n\nEstates on Frankford, Dallas\n\n- Available From: 25th November 2026 but also can join from 1st December 2026\n- Rent: $350/month + utilities\n- Fully furnished common areas including kitchen, laundry, and living area\n- Convenient location with easy access to nearby bus stops\n- Located in a well-maintained residential community\n\nLocation Highlights: Spacious apartment. In-unit washer & dryer. Amenities like clubroom, Gym, and swimming pool\n\nDM me if interested or for more details. Immediate move in available.",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 35000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2026-12-01", "available_until": null, "bedrooms": null, "bathrooms": null, "occupancy": null}
+      ]
+    },
+    {
+      "id": "wa-03", "group": "WhatsApp: UTD Friendship Bridge", "published": "2026-12-01", "published_note": "on or before Dec 1, 2026",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["pearl"],
+      "hall": true,
+      "text": "Permanent Hall Accommodation Available - Pearl on Frankford\n\nLocation: Pearl on Frankford Apartments\nAccommodation: 2BHK / 1 Bathroom (2B1B)\nLooking for: 1 female roommate (vegetarian or non-vegetarian welcome).\nRent: $395/month\nAvailability: January 1st week, 2027\nDuration: Until the end of the lease in May 2027 (extension may be possible).\n\nYou will be sharing the apartment with 2 other working girls (total of 3 girls in the house).\n\nHall Accommodation Setup: The hall has been fully arranged as a personal living space, including personal bed with bed frame, personal table, personal closet.\n\nFurniture Available for Sale: The bed, bed frame, table, closet, and other setup items are available for purchase if interested.",
+      "listings": [
+        {"room_type": "other", "rent_cents": 39500, "rent_basis": "per_person", "utilities": "unknown",
+         "available_from": "2027-01-07", "available_until": "2027-05-31", "bedrooms": 2, "bathrooms": 1, "occupancy": 3}
+      ]
+    },
+    {
+      "id": "wa-04", "group": "WhatsApp: UTD Friendship Bridge", "published": "2026-12-02",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["eof"],
+      "text": "Permanent | Shared / Private Accommodation\nFrom Jan 1, 2027\nEstates on Frankford, Building 01\n2B/2B Apartment\nDetails:\n- Clean & well-maintained\n- In-unit Washer, Dryer, Dishwasher & Microwave included\n- 8-10 min walk to Walmart & Sam's Club\nRent:\n- Shared: $450/month + utilities\n- Private: $900/month + utilities\nTransit: 2-minute walk to 883 & 232 bus stops\nDM for more details",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 45000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2027-01-01", "available_until": null, "bedrooms": 2, "bathrooms": 2, "occupancy": null},
+        {"room_type": "private_bedroom", "rent_cents": 90000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2027-01-01", "available_until": null, "bedrooms": 2, "bathrooms": 2, "occupancy": null}
+      ]
+    },
+    {
+      "id": "feed-01", "group": "Campus app feed: Housing", "published": "2026-12-05", "repost_dates": ["2026-12-08"],
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["northside"],
+      "text": "Temporary Accommodation\nAvailable from Dec 17th to January 17th\nNorthside Apartment (Walking distance to 7-Eleven and UTD)\nApartment Type: 2B/2B\nApartment Details:\n- Clean and well maintained apartment\n- Fully equipped kitchen Microwave, Refrigerator, Dishwasher\n- Fully furnished\n- Clubhouse, gym, swimming pool\n- 2-min walk to UTD\n- Close to Tom Thumb, Starbucks, Subway, & more\nRent: $500 (negotiable) + utilities (shared)\nPrivate - $1000(negotiable)+ utilities\nNearby Stores: Tom Thumb, CVS\nCommute: Walkable distance to UTD & nearby bus stops\nContact: [phone removed]",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 50000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2026-12-17", "available_until": "2027-01-17", "bedrooms": 2, "bathrooms": 2, "occupancy": null},
+        {"room_type": "private_bedroom", "rent_cents": 100000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2026-12-17", "available_until": "2027-01-17", "bedrooms": 2, "bathrooms": 2, "occupancy": null}
+      ]
+    },
+    {
+      "id": "feed-02", "group": "Campus app feed: Housing", "published": "2026-12-06", "repost_dates": ["2026-12-08"],
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["northside"],
+      "text": "Lease Takeover Available - Northside Apartments | January 2027\n\nLooking for someone to take over my lease at Northside Apartments, Building 1, right next to UT Dallas.\n\nLocation: Northside, Richardson, TX\nRent: $1,055/month + utilities\nLease term: January 2027 - July 22, 2027\nApartment: 3B3B, fully furnished, male apartment\n\nI WILL COVER THE LEASE TRANSFER FEE!\n\nApartment Features: Private bedroom and private bathroom. Bed, mattress, study desk, chair and dresser. Fully furnished living room with TV. Kitchen with stainless steel appliances. In-unit washer and dryer.\n\nCommunity Amenities: Walking distance to UT Dallas. Comet Cruiser bus stop nearby. Gym and swimming pools. Basketball and pickleball courts. Study rooms and game rooms. Restaurants and shops within walking distance.\n\nIf you're interested, feel free to DM me or text me at [phone removed]. I can share pictures and arrange an apartment tour.",
+      "listings": [
+        {"room_type": "private_bedroom", "rent_cents": 105500, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2027-01-01", "available_until": "2027-07-22", "bedrooms": 3, "bathrooms": 3, "occupancy": 3}
+      ]
+    },
+    {
+      "id": "feed-03", "group": "Campus app feed: Housing", "published": "2026-12-07", "repost_dates": ["2026-12-08"],
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["pearl"],
+      "text": "Accommodation Available\nAvailable in January 2027\nLocation: Grandea Northland, 7421 Frankford Rd, Dallas, TX 75252\nRoom Details:\n- Bedroom in 2B2B apartment\n- Shared with one other male roommate\n- 5 people in the apartment in total\n- Male occupants only\nRent: $400/month + utilities\nWasher and dryer available in the unit.\nApartment Highlights:\n- Just a 1-minute walk to the bus stop (Routes 883 & 232)\n- Convenient access to UTD\n- Close to Tom Thumb, Wendy's, Subway, and other essentials\n- Community amenities include: Fitness Center, Swimming Pool, Community Lounge\nInterested? Feel free to contact me at [phone removed]",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 40000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2027-01-01", "available_until": null, "bedrooms": 2, "bathrooms": 2, "occupancy": 5}
+      ]
+    },
+    {
+      "id": "feed-04", "group": "Campus app feed: Housing", "published": "2026-12-07",
+      "listing_type": "wanted", "mention_type": "neutral", "properties": ["eof", "pearl"],
+      "text": "Hello!\n\nWe are looking for one female roommate to join our lease from mid-January 2027 to December 2027.\n\nLocation: EOF or Pearl\n\nWe are looking for someone who is preferably vegetarian, clean, and respectful of shared spaces.\n\nIf you're interested or have any leads, please DM me for more details.",
+      "listings": []
+    },
+    {
+      "id": "feed-05", "group": "Campus app feed: Housing", "published": "2026-12-08",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["maa_highlands_north"],
+      "text": "Female roommate wanted | MAA Highlands North (near UTD)\n\nLease transfer: 1 spot in a shared 1B1B. The other roommate is staying. The transfer goes through the leasing office. Room & rent split to be arranged with the remaining roommate.\n$883/mo + utilities (negotiable)\nMove in ASAP. Lease ends Feb 9, 2027.\n\n16500 Lauder Ln, Dallas, TX 75248\n1.5 miles from UTD (about 5 min drive). The DART 883 bus stops right at the community.\n\nIn-unit washer/dryer, full kitchen, walk-in closet, smart home features, WiFi. 2 pools, hot tub, 24h gym, grills, dog park, parking. Close to Target, groceries and restaurants. Quiet community.\n\nDM me for pictures or a tour!",
+      "listings": [
+        {"room_type": "unknown", "rent_cents": 88300, "rent_basis": "unknown", "utilities": "no",
+         "available_from": "2026-12-08", "available_until": "2027-02-09", "bedrooms": 1, "bathrooms": 1, "occupancy": 2}
+      ]
+    },
+    {
+      "id": "feed-06", "group": "Campus app feed: Housing", "published": "2026-12-08",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["northside"],
+      "text": "Private (Female)/ Shared (Two Females/Couple) Accommodation available in Northside (2b2b apartment, 4th Floor, Building No.5)\nAvailable: 20-25th Dec to July 2027 (Can extend lease)\nRent (Including Base Rent, Utilities): $590-$630 (Shared), $1180-$1230 (Private)\n\nClose to UTD, 711, Drafthouse, Bindass, Fukuro, Insomnia Cookies.\nAccessible by: 883, 232, 241, DART Silverline\nLocation: Northside Apartments\n\nDM for more details!",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 59000, "rent_high_cents": 63000, "rent_basis": "per_person", "utilities": "yes",
+         "available_from": "2026-12-25", "available_until": "2027-07-01", "bedrooms": 2, "bathrooms": 2, "occupancy": null},
+        {"room_type": "private_bedroom", "rent_cents": 118000, "rent_high_cents": 123000, "rent_basis": "per_person", "utilities": "yes",
+         "available_from": "2026-12-25", "available_until": "2027-07-01", "bedrooms": 2, "bathrooms": 2, "occupancy": null}
+      ]
+    },
+    {
+      "id": "feed-07", "group": "Campus app feed: Housing", "published": "2026-12-08",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["northside"],
+      "text": "Shared (Two people in a room)\n\nFully Furnished Accommodation available in Northside (2b2b apartment, 1st Floor, Building No.5)\n\nAvailable: December End (Flexible) to July 22, 2027\nRent: $650 per person + utilities\n\nClose to UTD, 711, Drafthouse, Bindass, Fukuro, Insomnia Cookies.\nAccessible by: 883, 232, 241, DART Silverline\nLocation: Northside Apartments\n\nDM for details: [phone removed]",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 65000, "rent_basis": "per_person", "utilities": "no",
+         "available_from": "2026-12-31", "available_until": "2027-07-22", "bedrooms": 2, "bathrooms": 2, "occupancy": null}
+      ]
+    },
+    {
+      "id": "feed-08", "group": "Campus app feed: Housing", "published": "2026-12-08",
+      "listing_type": "offer", "mention_type": "advertisement", "properties": ["northside"],
+      "text": "Temporary Accommodation\nAvailable from Dec 10th to January 31th\nNorthside Apartment (Walking distance to 7-Eleven and UTD)\nApartment Type: Townhouse 2B/2B\nApartment Details:\n- Clean and well maintained apartment\n- Fully equipped kitchen Microwave, Refrigerator, Dishwasher\n- Fully furnished\n- Clubhouse, gym, swimming pool\n- 2-min walk to UTD\n- Close to Tom Thumb, Starbucks, Subway, & more\nRent: $500 (negotiable) + with utilities (shared) (per month)\nPrivate - $1000(negotiable)+ with utilities (per month)\nNearby Stores: Tom Thumb, CVS\nCommute: Walkable distance to UTD & nearby bus stops\nContact: [phone removed]",
+      "listings": [
+        {"room_type": "shared_bedroom", "rent_cents": 50000, "rent_basis": "per_person", "utilities": "unknown",
+         "available_from": "2026-12-10", "available_until": "2027-01-31", "bedrooms": 2, "bathrooms": 2, "occupancy": null},
+        {"room_type": "private_bedroom", "rent_cents": 100000, "rent_basis": "per_person", "utilities": "unknown",
+         "available_from": "2026-12-10", "available_until": "2027-01-31", "bedrooms": 2, "bathrooms": 2, "occupancy": null}
+      ]
+    }
+  ],
+  "left_out": [
+    "Living-hall space in a 1B1B near UTD, $450-460 incl. utilities (Dec 5): no property named.",
+    "1B1B lease takeover, $1,395 base rent plus add-ons, 3-minute walk to UTD (Dec 8): no property named.",
+    "Two private rooms in a house about 5 miles from UTD, $850 incl. utilities (Dec 9): no property named."
+  ]
+}

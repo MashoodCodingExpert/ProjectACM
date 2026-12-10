@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgres:16.6
+    environment:
+      POSTGRES_USER: budget
+      POSTGRES_PASSWORD: budget
+      POSTGRES_DB: student_budget
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U budget -d student_budget"]
+      interval: 5s
+      retries: 10
+
+  backend:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    environment:
+      ENVIRONMENT: development
+      DATABASE_URL: postgresql+psycopg://budget:budget@db:5432/student_budget
+      AUTH_SECRET: ${AUTH_SECRET:-dev-only-change-me-dev-only-change-me}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      ALLOWED_ORIGINS: http://localhost:3000
+      EMBEDDED_WORKER: "false"   # the worker service runs jobs
+    ports: ["8000:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  worker:
+    build: {context: ., dockerfile: backend/Dockerfile}
+    command: ["python", "-m", "app.cli", "worker"]
+    environment:
+      ENVIRONMENT: development
+      EMBEDDED_WORKER: "false"
+      DATABASE_URL: postgresql+psycopg://budget:budget@db:5432/student_budget
+      AUTH_SECRET: ${AUTH_SECRET:-dev-only-change-me-dev-only-change-me}
+      DEMO_MODE: ${DEMO_MODE:-true}
+    depends_on:
+      db: {condition: service_healthy}
+
+volumes:
+  pgdata:

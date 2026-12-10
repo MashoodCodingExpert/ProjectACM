@@ -1,0 +1,10 @@
+category,low_cents,typical_cents,high_cents,observed_at,note
+utilities,4000,6000,9000,2026-12-01,SYNTHETIC demo value. Not sourced. Replace with verified UTD-area estimate.
+internet,2000,3500,6000,2026-12-01,SYNTHETIC demo value. Not sourced. Replace with verified UTD-area estimate.
+phone,1500,3000,5000,2026-12-01,SYNTHETIC demo value. Not sourced. Replace with verified UTD-area estimate.
+groceries,18000,25000,32000,2026-12-01,SYNTHETIC demo value. Replaced by the meal plan once the grocery solver ships.
+transport,0,1500,6000,2026-12-01,SYNTHETIC demo value. Does not claim any transit benefit is free or available.
+laundry,1000,2000,3000,2026-12-01,SYNTHETIC demo value. Not sourced.
+household,1000,2000,4000,2026-12-01,SYNTHETIC demo value. Not sourced.
+personal,2000,3500,6000,2026-12-01,SYNTHETIC demo value. Not sourced.
+leisure,2000,4000,8000,2026-12-01,SYNTHETIC demo value. Not sourced.
